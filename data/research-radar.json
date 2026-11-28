@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-28T02:01:26+00:00",
+  "updated_at": "2026-11-28T16:13:27+00:00",
   "window_days": 45,
   "sources": [
     "arXiv",
@@ -11,65 +11,66 @@
   "items": [
     {
       "area": "Inteligência artificial",
-      "title": "Learning-Based Grey Wolf Optimizer for Resource Optimization Design in Cloud-Edge Collaborative Environments",
+      "title": "AdductMLib: A Machine Learning-Ready Library of 177,984 Compounds for Predicting Mass Spectrometry Adducts",
       "published": "2026-11-28",
       "authors": [
-        "Tian Wang",
-        "Linli Xu",
-        "Lei Zhou",
-        "Bohan Zhang",
-        "Mingze Huang"
+        "Xiaoyun Wang",
+        "Jianxian Sun",
+        "Yifan Jiang",
+        "Albina Bolotokova",
+        "Pranav Nair",
+        "Elizabeth Xu"
       ],
-      "url": "https://doi.org/10.1142/s0218126626503196",
+      "url": "https://doi.org/10.1021/acs.analchem.6c01642",
       "source": "Crossref",
-      "doi": "10.1142/s0218126626503196",
-      "venue": "Journal of Circuits, Systems and Computers"
+      "doi": "10.1021/acs.analchem.6c01642",
+      "venue": "Analytical Chemistry"
     },
     {
       "area": "Linguagem e comunicação",
-      "title": "Correction to “Artificial intelligence and knowledge research networks between Central Asia and the European Union: A bibliometric study using OpenAlex (2000–2024)”",
+      "title": "When ICC meets national identity: cultural confidence in Chinese intercultural communication courses",
       "published": "2026-11-28",
       "authors": [
-        "Alyona Dmitriyeva",
-        "Zhaslan Nurbayev",
-        "Ruslan Abdullin",
-        "Yerbolat Sergazin",
-        "Balaussa Seilkhan"
+        "Chen Su"
       ],
-      "url": "https://doi.org/10.47909/ijsmc.423",
+      "url": "https://doi.org/10.1080/14708477.2026.2764993",
       "source": "Crossref",
-      "doi": "10.47909/ijsmc.423",
-      "venue": "Iberoamerican Journal of Science Measurement and Communication"
+      "doi": "10.1080/14708477.2026.2764993",
+      "venue": "Language and Intercultural Communication"
     },
     {
       "area": "Robótica e sistemas autônomos",
-      "title": "Comparative analysis of three classification systems for Mullerian anomalies using magnetic resonance imaging",
+      "title": "A novel physics-guided dynamic response prediction method of maglev train-bridge interaction systems considering electromagnetic suspension constraints",
       "published": "2026-11-28",
       "authors": [
-        "Mousam Panigrahi",
-        "Mohit K Shrivastva"
+        "Shuai Zhou",
+        "Cong Fang",
+        "Xuewen Zhang",
+        "Zhou Huang",
+        "Renze Xu",
+        "Lian Shen"
       ],
-      "url": "https://doi.org/10.4329/wjr.127277",
+      "url": "https://doi.org/10.1142/s021945542850109x",
       "source": "Crossref",
-      "doi": "10.4329/wjr.127277",
-      "venue": "World Journal of Radiology"
+      "doi": "10.1142/s021945542850109x",
+      "venue": "International Journal of Structural Stability and Dynamics"
     },
     {
       "area": "Biociências e saúde",
-      "title": "From formulation stability to soil-plant performance: Development and validation of an Azospirillum brasilense biostimulant for L’Aquila Saffron PDO",
+      "title": "Integrated transcriptomic and metabolomic analysis reveals LiCCoAOMT as a positive regulator associated with regaloside F accumulation during lily bulb development",
       "published": "2026-11-28",
       "authors": [
-        "Beatrice Farda",
-        "Rihab Djebaili",
-        "Loretta Pace",
-        "Giancarlo Pagnani",
-        "Michele Pisante",
-        "Marika Pellegrini"
+        "Yunyao Yang",
+        "Haiyang Yu",
+        "Minmin Chen",
+        "Lin Zhou",
+        "Ran Huang",
+        "Xin Han"
       ],
-      "url": "https://doi.org/10.1007/s00374-026-02078-5",
+      "url": "https://doi.org/10.1186/s12870-026-10426-8",
       "source": "Crossref",
-      "doi": "10.1007/s00374-026-02078-5",
-      "venue": "Biology and Fertility of Soils"
+      "doi": "10.1186/s12870-026-10426-8",
+      "venue": "BMC Plant Biology"
     },
     {
       "area": "Terra, clima e espaço",
