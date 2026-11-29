@@ -20,10 +20,12 @@ from email.message import EmailMessage
 from pathlib import Path
 from urllib.parse import urlparse
 
+from outreach_triage import classify
+
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "data" / "sources.json"
 FIELDS = [
-    "record_id", "title", "url", "category", "source", "source_license",
+    "record_id", "title", "url", "category", "source", "source_license", "candidate_type", "triage_score", "triage_signals",
     "contact_name", "contact_email", "contact_role", "contact_source_url",
     "contact_verified", "contact_basis", "approval", "offer_terms_url",
     "offer_terms_version", "status", "notes",
@@ -54,9 +56,21 @@ def load_records(path: Path) -> list[dict]:
 def sample_records(records: list[dict], count: int) -> list[dict]:
     # Stable, evenly distributed sample: no dependence on shard ordering alone.
     valid = [r for r in records if isinstance(r, dict) and r.get("url")]
-    valid.sort(key=lambda r: hashlib.sha256(
-        (str(r.get("id", "")) + "|" + str(r.get("url", ""))).encode("utf-8")
-    ).digest())
+    priority = {
+        "commercial_candidate": 0,
+        "organization_candidate": 1,
+        "educational_cultural": 2,
+        "government_public": 4,
+        "unclear": 5,
+        "individual_or_personal": 6,
+    }
+    def rank(record):
+        kind, score, confidence, signals, status = classify(record)
+        stable = hashlib.sha256(
+            (str(record.get("id", "")) + "|" + str(record.get("url", ""))).encode("utf-8")
+        ).digest()
+        return (priority.get(kind, 5), -score, stable)
+    valid.sort(key=rank)
     return valid[:count]
 
 
@@ -75,6 +89,9 @@ def export_sample(args: argparse.Namespace) -> None:
                 "category": r.get("category", ""),
                 "source": r.get("source", ""),
                 "source_license": r.get("source_license", ""),
+                "candidate_type": classify(r)[0],
+                "triage_score": classify(r)[1],
+                "triage_signals": classify(r)[3],
                 "contact_verified": "no",
                 "approval": "pending",
                 "status": "needs_contact_research",
@@ -119,23 +136,26 @@ def build_drafts(args: argparse.Namespace) -> None:
         greeting = f"Olá, {name}!" if name else "Olá!"
         msg = EmailMessage()
         msg["To"] = email
-        msg["Subject"] = f"CAOS — proposta de presença e garantia para {title}"
+        msg["Subject"] = f"CAOS — optional sponsored visibility for {title}"
         msg.set_content(
             f"{greeting}\n\n"
-            "Estou entrando em contato em nome do CAOS, um diretório internacional "
-            "de links para recursos, instituições e fontes de informação. "
-            "Encontramos este endereço em nosso catálogo público:\n"
+            "I’m reaching out from CAOS, an international public directory for "
+            "knowledge, research, culture and information resources. We found "
+            "your project in our public catalogue:\n"
             f"{site}\n\n"
-            "Estamos apresentando uma opção voluntária de garantia vitalícia por "
-            "US$ 20 para o registro indicado. A adesão não é necessária para que "
-            "o link permaneça listado no catálogo. A cobertura, as condições, "
-            "as limitações e a entidade responsável estão descritas nos termos "
-            f"da oferta (versão {row['offer_terms_version']}):\n{terms}\n\n"
-            "Se esta mensagem não for pertinente, basta responder informando "
-            "que não deseja novos contatos; registraremos a oposição.\n\n"
-            "Atenciosamente,\nEquipe CAOS\n"
+            "We are testing an optional sponsored listing: US$20 per month or "
+            "US$200 per year. It provides a clearly labelled placement in a "
+            "relevant category. Ordinary directory listings remain free, and "
+            "payment does not affect editorial decisions or organic search "
+            "rankings. We do not promise traffic or sales.\n\n"
+            "Offer details and application: "
+            "https://carlosjuniorcj16-code.github.io/CAOS/sponsor.html\n\n"
+            "If this is not relevant, reply with ‘no further contact’ and we "
+            "will add this address to our suppression list. This is a one-time "
+            "message; we will not send follow-ups unless you reply.\n\n"
+            "Best regards,\nCAOS team\n"
             "https://carlosjuniorcj16-code.github.io/CAOS/\n\n"
-            f"Contato comercial público consultado: {source}\n"
+            f"Public business contact source: {source}\n"
         )
         safe_id = re.sub(r"[^A-Za-z0-9_-]+", "-", str(row.get("record_id", "record")))
         path = args.output / f"{safe_id}.eml"
