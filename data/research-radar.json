@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-28T16:13:27+00:00",
+  "updated_at": "2026-11-29T00:41:40+00:00",
   "window_days": 45,
   "sources": [
     "arXiv",
@@ -11,82 +11,73 @@
   "items": [
     {
       "area": "Inteligência artificial",
-      "title": "AdductMLib: A Machine Learning-Ready Library of 177,984 Compounds for Predicting Mass Spectrometry Adducts",
-      "published": "2026-11-28",
+      "title": "Comparative Analysis of the NACA 4412 Airfoil for Subsonic and Transonic Flow Using Artificial Neural Networks Based on Bayesian Regularization Method",
+      "published": "2026-11-29",
       "authors": [
-        "Xiaoyun Wang",
-        "Jianxian Sun",
-        "Yifan Jiang",
-        "Albina Bolotokova",
-        "Pranav Nair",
-        "Elizabeth Xu"
+        "Mamoon Aamir",
+        "Aqsa Zafar Abbasi"
       ],
-      "url": "https://doi.org/10.1021/acs.analchem.6c01642",
+      "url": "https://doi.org/10.64518/uohjs.2027.01",
       "source": "Crossref",
-      "doi": "10.1021/acs.analchem.6c01642",
-      "venue": "Analytical Chemistry"
+      "doi": "10.64518/uohjs.2027.01",
+      "venue": "The University of Ha’il Journal of Science (UOHJS)"
     },
     {
       "area": "Linguagem e comunicação",
-      "title": "When ICC meets national identity: cultural confidence in Chinese intercultural communication courses",
-      "published": "2026-11-28",
+      "title": "The MAY-preorder for Timed Systems with Asynchronous Communication",
+      "published": "2026-11-29",
       "authors": [
-        "Chen Su"
+        "Giovanni Bernardi",
+        "Maryline Zhang",
+        "Pedro Ribeiro"
       ],
-      "url": "https://doi.org/10.1080/14708477.2026.2764993",
+      "url": "https://doi.org/10.4204/eptcs.458.4",
       "source": "Crossref",
-      "doi": "10.1080/14708477.2026.2764993",
-      "venue": "Language and Intercultural Communication"
+      "doi": "10.4204/eptcs.458.4",
+      "venue": "Electronic Proceedings in Theoretical Computer Science"
     },
     {
       "area": "Robótica e sistemas autônomos",
-      "title": "A novel physics-guided dynamic response prediction method of maglev train-bridge interaction systems considering electromagnetic suspension constraints",
-      "published": "2026-11-28",
+      "title": "The MAY-preorder for Timed Systems with Asynchronous Communication",
+      "published": "2026-11-29",
       "authors": [
-        "Shuai Zhou",
-        "Cong Fang",
-        "Xuewen Zhang",
-        "Zhou Huang",
-        "Renze Xu",
-        "Lian Shen"
+        "Giovanni Bernardi",
+        "Maryline Zhang",
+        "Pedro Ribeiro"
       ],
-      "url": "https://doi.org/10.1142/s021945542850109x",
+      "url": "https://doi.org/10.4204/eptcs.458.4",
       "source": "Crossref",
-      "doi": "10.1142/s021945542850109x",
-      "venue": "International Journal of Structural Stability and Dynamics"
-    },
-    {
-      "area": "Biociências e saúde",
-      "title": "Integrated transcriptomic and metabolomic analysis reveals LiCCoAOMT as a positive regulator associated with regaloside F accumulation during lily bulb development",
-      "published": "2026-11-28",
-      "authors": [
-        "Yunyao Yang",
-        "Haiyang Yu",
-        "Minmin Chen",
-        "Lin Zhou",
-        "Ran Huang",
-        "Xin Han"
-      ],
-      "url": "https://doi.org/10.1186/s12870-026-10426-8",
-      "source": "Crossref",
-      "doi": "10.1186/s12870-026-10426-8",
-      "venue": "BMC Plant Biology"
+      "doi": "10.4204/eptcs.458.4",
+      "venue": "Electronic Proceedings in Theoretical Computer Science"
     },
     {
       "area": "Terra, clima e espaço",
-      "title": "Enhancing SDLC Efficiency: A Case Study Comparing Low-Code and Traditional Development Approaches",
-      "published": "2026-11-28",
+      "title": "THE ARCTIC’S ASYMMETRIC SECURITY DILEMMA: CLIMATE CHANGE AND GREAT POWER RIVALRY",
+      "published": "2026-11-29",
       "authors": [
-        "Hyggor da Silva Medeiros",
-        "Julio Jordanny Herrera Moncayo",
-        "Leandro De Souza Bezerra",
-        "Jefferson Tiago Santos De Oliveira",
-        "Fernando Trinidad España"
+        "Çağla Mavruk"
       ],
-      "url": "https://doi.org/10.3897/jucs.174345",
+      "url": "https://doi.org/10.53092/duiibfd.1989278",
       "source": "Crossref",
-      "doi": "10.3897/jucs.174345",
-      "venue": "JUCS - Journal of Universal Computer Science"
+      "doi": "10.53092/duiibfd.1989278",
+      "venue": "Dicle Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi"
+    },
+    {
+      "area": "Data centers e infraestrutura computacional",
+      "title": "Diagnosing the Fe line complex of the intracluster medium using XRISM high-resolution spectroscopy",
+      "published": "2026-11-29",
+      "authors": [
+        "K. Fukushima",
+        "L. Hirata",
+        "N. Y. Yamasaki",
+        "P. Chakraborty",
+        "S. Dupourqué",
+        "A. R. Foster"
+      ],
+      "url": "https://doi.org/10.1051/0004-6361/202662469",
+      "source": "Crossref",
+      "doi": "10.1051/0004-6361/202662469",
+      "venue": "Astronomy &amp; Astrophysics"
     }
   ],
   "source_health": {
