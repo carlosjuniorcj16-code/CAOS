@@ -17,7 +17,7 @@ A presença de um link não significa endosso, certificação ou garantia de dis
 
 ## Idiomas
 
-A interface está disponível em 15 idiomas: português brasileiro, inglês, espanhol, francês, alemão, italiano, chinês simplificado, japonês, russo, neerlandês, polonês, coreano, árabe, hindi e turco. O seletor altera também o idioma do documento e a direção de leitura para árabe. O português brasileiro é o idioma inicial. Os nomes oficiais das instituições e serviços são preservados. As traduções das descrições, categorias, tipos e condições de acesso são armazenadas por registro em `translations` e `topic_i18n`. Use `scripts/translate_catalog.py` para preencher ou atualizar os campos ausentes com um endpoint compatível com LibreTranslate. O processo é retomável e não sobrescreve traduções já existentes.
+A interface está disponível em 15 idiomas: português brasileiro, inglês, espanhol, francês, alemão, italiano, chinês simplificado, japonês, russo, neerlandês, polonês, coreano, árabe, hindi e turco. O seletor altera também o idioma do documento e a direção de leitura para árabe. O inglês é o idioma inicial; o português brasileiro continua disponível no seletor, junto aos outros 13 idiomas. Os nomes oficiais das instituições e serviços são preservados. As traduções das descrições, categorias, tipos e condições de acesso são armazenadas por registro em `translations` e `topic_i18n`. Use `scripts/translate_catalog.py` para preencher ou atualizar os campos ausentes com um endpoint compatível com LibreTranslate. O processo é retomável e não sobrescreve traduções já existentes.
 
 ## Expansão do catálogo
 
