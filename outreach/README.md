@@ -7,8 +7,11 @@
 - Pesquisar somente contatos comerciais/institucionais publicados pelo próprio site ou contatos que deram opt-in explícito.
 - Registrar a URL da página oficial onde o contato foi encontrado e a base do contato.
 - Respeitar imediatamente pedidos de não contato e manter uma lista de supressão antes de qualquer nova campanha.
-- A adesão de US$ 20 é opcional. A permanência do link no catálogo não depende de pagamento.
-- Não enviar nada automaticamente. O modo do piloto é aprovação humana individual.
+- A oferta piloto é US$ 20/mês ou US$ 200/ano, opcional. A permanência do link no catálogo não depende de pagamento.
+- Patrocínio compra apenas uma posição adicional claramente identificada; não compra ranking editorial, endosso, tráfego ou vendas.
+- A automação comercial pode enviar somente mensagens individualizadas em baixo volume, após verificar a página oficial, o endereço profissional publicado, a pertinência e a base legal aplicável. Limite operacional: até 3 primeiras mensagens por dia e 15 por semana; nunca usar CC/BCC em lote.
+- Respeitar a lista de supressão e não enviar novos contatos após oposição, reclamação, bounce ou pedido de descadastro. Não fazer follow-up sem resposta que convide a continuar.
+- O script local descrito aqui continua sem enviar e-mails: ele exporta contatos e gera arquivos .eml para revisão. O envio automatizado é uma operação separada, via Gmail conectado, com os limites acima.
 
 ## Fluxo
 
@@ -21,7 +24,7 @@
 6. Antes de gerar mensagens, publicar e revisar os termos da oferta e preencher `offer_terms_url` e `offer_terms_version` em cada linha aprovada.
 7. Gerar arquivos para revisão:
    `python scripts/outreach_pilot.py build-drafts`
-8. Revisar cada arquivo .eml. A ferramenta não envia e não cria rascunhos no Gmail. O envio, se autorizado depois, deve ocorrer individualmente ou em lotes pequenos, com monitoramento de respostas e descadastros.
+8. Revisar cada arquivo .eml. A ferramenta não envia e não cria rascunhos no Gmail. O envio via automação ocorre individualmente, em baixo volume e somente depois de verificação de cada contato; respostas e descadastros devem ser monitorados.
 
 ## Campos de controle
 
