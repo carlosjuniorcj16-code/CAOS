@@ -54,7 +54,7 @@ def load_records(path: Path) -> list[dict]:
 
 
 def sample_records(records: list[dict], count: int) -> list[dict]:
-    # Stable, evenly distributed sample: no dependence on shard ordering alone.
+    # Prioritize plausible independent organizations, with a stable tie-breaker.
     valid = [r for r in records if isinstance(r, dict) and r.get("url")]
     priority = {
         "commercial_candidate": 0,
@@ -133,7 +133,7 @@ def build_drafts(args: argparse.Namespace) -> None:
             skipped += 1
             continue
         name = (row.get("contact_name") or "").strip()
-        greeting = f"Olá, {name}!" if name else "Olá!"
+        greeting = f"Hello, {name}!" if name else "Hello!"
         msg = EmailMessage()
         msg["To"] = email
         msg["Subject"] = f"CAOS — optional sponsored visibility for {title}"
