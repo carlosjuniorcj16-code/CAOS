@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-29T00:41:40+00:00",
+  "updated_at": "2026-11-29T16:18:27+00:00",
   "window_days": 45,
   "sources": [
     "arXiv",
@@ -11,73 +11,79 @@
   "items": [
     {
       "area": "Inteligência artificial",
-      "title": "Comparative Analysis of the NACA 4412 Airfoil for Subsonic and Transonic Flow Using Artificial Neural Networks Based on Bayesian Regularization Method",
+      "title": "Development and external validation of machine learning models for predicting hypercapnic respiratory failure in ICU patients with COPD",
       "published": "2026-11-29",
       "authors": [
-        "Mamoon Aamir",
-        "Aqsa Zafar Abbasi"
+        "Yunpeng Wang",
+        "Fen Wu",
+        "Yumin Fu",
+        "Kai Sun",
+        "Jijing Zhao"
       ],
-      "url": "https://doi.org/10.64518/uohjs.2027.01",
+      "url": "https://doi.org/10.1038/s41598-026-82926-4",
       "source": "Crossref",
-      "doi": "10.64518/uohjs.2027.01",
-      "venue": "The University of Ha’il Journal of Science (UOHJS)"
+      "doi": "10.1038/s41598-026-82926-4",
+      "venue": "Scientific Reports"
     },
     {
       "area": "Linguagem e comunicação",
-      "title": "The MAY-preorder for Timed Systems with Asynchronous Communication",
+      "title": "Perceptions of Organizational Injustice: Why and when Employees React With Negative Work-Related Behaviors",
       "published": "2026-11-29",
       "authors": [
-        "Giovanni Bernardi",
-        "Maryline Zhang",
-        "Pedro Ribeiro"
+        "Cen April Yue",
+        "Baobao Song",
+        "Weiting Tao",
+        "Tasnia Alam"
       ],
-      "url": "https://doi.org/10.4204/eptcs.458.4",
+      "url": "https://doi.org/10.1177/08933189261513772",
       "source": "Crossref",
-      "doi": "10.4204/eptcs.458.4",
-      "venue": "Electronic Proceedings in Theoretical Computer Science"
+      "doi": "10.1177/08933189261513772",
+      "venue": "Management Communication Quarterly"
     },
     {
       "area": "Robótica e sistemas autônomos",
-      "title": "The MAY-preorder for Timed Systems with Asynchronous Communication",
+      "title": "PureChain Blood Matching System (P-BMS): a permissioned blockchain smart-contract framework for secure and auditable blood matching in healthcare systems",
       "published": "2026-11-29",
       "authors": [
-        "Giovanni Bernardi",
-        "Maryline Zhang",
-        "Pedro Ribeiro"
+        "Chigozie Athanasius Nnadiekwe",
+        "Ikechi Saviour Igboanusi",
+        "Jonathan Mukisa Kalibbala",
+        "Jae-Min Lee",
+        "Dong Seong Kim"
       ],
-      "url": "https://doi.org/10.4204/eptcs.458.4",
+      "url": "https://doi.org/10.7717/peerj-cs.4125",
       "source": "Crossref",
-      "doi": "10.4204/eptcs.458.4",
-      "venue": "Electronic Proceedings in Theoretical Computer Science"
+      "doi": "10.7717/peerj-cs.4125",
+      "venue": "PeerJ Computer Science"
+    },
+    {
+      "area": "Biociências e saúde",
+      "title": "ASSESSMENT OF SOME BIOCHEMICAL MARKERS IN IRAQI PATIENTS WITH HELICOBACTER PYLORI INFECTIONS",
+      "published": "2026-11-29",
+      "authors": [
+        "Hind Mahmood Jumaah",
+        "Mohanad S. Al-Fayyadh",
+        "Amal S Naji"
+      ],
+      "url": "https://doi.org/10.30574/msabp.2026.19.2.0081",
+      "source": "Crossref",
+      "doi": "10.30574/msabp.2026.19.2.0081",
+      "venue": "Magna Scientia Advanced Biology and Pharmacy"
     },
     {
       "area": "Terra, clima e espaço",
-      "title": "THE ARCTIC’S ASYMMETRIC SECURITY DILEMMA: CLIMATE CHANGE AND GREAT POWER RIVALRY",
+      "title": "EVALUATION OF THE ANTHELMINTHIC EFFICACY OF &lt;i&gt;LAMIUM PURPUREUM &lt;/i&gt;LEAF EXTRACTS AGAINST &lt;i&gt;HAEMONCHUS CONTORTUS&lt;/i&gt;",
       "published": "2026-11-29",
       "authors": [
-        "Çağla Mavruk"
+        "H.H Sani",
+        "S.M Aliya",
+        "A.M Aisha",
+        "A.K Maigari"
       ],
-      "url": "https://doi.org/10.53092/duiibfd.1989278",
+      "url": "https://doi.org/10.46654/954r6955",
       "source": "Crossref",
-      "doi": "10.53092/duiibfd.1989278",
-      "venue": "Dicle Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi"
-    },
-    {
-      "area": "Data centers e infraestrutura computacional",
-      "title": "Diagnosing the Fe line complex of the intracluster medium using XRISM high-resolution spectroscopy",
-      "published": "2026-11-29",
-      "authors": [
-        "K. Fukushima",
-        "L. Hirata",
-        "N. Y. Yamasaki",
-        "P. Chakraborty",
-        "S. Dupourqué",
-        "A. R. Foster"
-      ],
-      "url": "https://doi.org/10.1051/0004-6361/202662469",
-      "source": "Crossref",
-      "doi": "10.1051/0004-6361/202662469",
-      "venue": "Astronomy &amp; Astrophysics"
+      "doi": "10.46654/954r6955",
+      "venue": "Open Access Journal of Science Research"
     }
   ],
   "source_health": {
