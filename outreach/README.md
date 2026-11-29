@@ -7,7 +7,8 @@
 - Pesquisar somente contatos comerciais/institucionais publicados pelo próprio site ou contatos que deram opt-in explícito.
 - Registrar a URL da página oficial onde o contato foi encontrado e a base do contato.
 - Respeitar imediatamente pedidos de não contato e manter uma lista de supressão antes de qualquer nova campanha.
-- A adesão de US$ 20 é opcional. A permanência do link no catálogo não depende de pagamento.
+- A oferta piloto é US$ 20/mês ou US$ 200/ano, opcional. A permanência do link no catálogo não depende de pagamento.
+- Patrocínio compra apenas uma posição adicional claramente identificada; não compra ranking editorial, endosso, tráfego ou vendas.
 - Não enviar nada automaticamente. O modo do piloto é aprovação humana individual.
 
 ## Fluxo
