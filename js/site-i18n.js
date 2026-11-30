@@ -25,7 +25,7 @@ L.forEach(x=>{const o=document.createElement("option");o.value=x;o.textContent=n
 const host=document.querySelector("header nav")||document.querySelector("header .top-inner")||document.querySelector("header .bar");if(host)host.append(s);
 const $=id=>document.getElementById(id);
 function apply(code,options={}){
- const lang=L.includes(code)?code:"pt",t=N[lang];document.documentElement.lang=lang==="pt"?"pt-BR":lang==="zh"?"zh-CN":lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";s.value=lang;
+ const lang=L.includes(code)?code:"en",t=N[lang];document.documentElement.lang=lang==="pt"?"pt-BR":lang==="zh"?"zh-CN":lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";s.value=lang;
  document.querySelectorAll("header nav a[href]").forEach(a=>{const k=H[a.getAttribute("href")];if(k!==undefined)a.textContent=t.nav[k]});
  const back=document.querySelector("header .back");if(back)back.textContent="← "+t.nav[8];
  const search=$("search")||$("qsearch")||$("q");if(search){search.placeholder=t.search;search.setAttribute("aria-label",t.search)}
@@ -47,6 +47,6 @@ function apply(code,options={}){
  if(options.manual){try{localStorage.setItem("caos-language-manual",lang)}catch(e){}}
  document.dispatchEvent(new CustomEvent("caos:languagechange",{detail:{language:lang}}));
 }
-let current="pt";try{current=localStorage.getItem("caos-language-manual")||"pt"}catch(e){}
+let current="en";try{current=localStorage.getItem("caos-language-manual")||"en"}catch(e){}
 s.addEventListener("change",e=>apply(s.value,{manual:!e.caosAuto}));apply(current);
 })();
