@@ -24,7 +24,7 @@ const s=document.createElement("select");s.id="caos-language";s.setAttribute("ar
 L.forEach(x=>{const o=document.createElement("option");o.value=x;o.textContent=names[x];s.append(o)});
 const host=document.querySelector("header nav")||document.querySelector("header .top-inner")||document.querySelector("header .bar");if(host)host.append(s);
 const $=id=>document.getElementById(id);
-function apply(code){
+function apply(code,options={}){
  const lang=L.includes(code)?code:"pt",t=N[lang];document.documentElement.lang=lang==="pt"?"pt-BR":lang==="zh"?"zh-CN":lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";s.value=lang;
  document.querySelectorAll("header nav a[href]").forEach(a=>{const k=H[a.getAttribute("href")];if(k!==undefined)a.textContent=t.nav[k]});
  const back=document.querySelector("header .back");if(back)back.textContent="← "+t.nav[8];
@@ -44,9 +44,9 @@ function apply(code){
  setText("#signOutButton",a[15]);
 }
  document.querySelectorAll("header .brand small").forEach(el=>{if(page==="software.html")el.textContent=t.nav[4];else if(page==="freeware.html")el.textContent=t.nav[5];else if(page==="quantum.html")el.textContent=t.nav[6];else if(page==="radar.html")el.textContent=t.nav[1];else if(page==="leituras.html")el.textContent=t.nav[2];else if(page==="ai-data.html")el.textContent=t.nav[3]});
- try{localStorage.setItem("caos-language",lang)}catch(e){}
+ if(options.manual){try{localStorage.setItem("caos-language-manual",lang)}catch(e){}}
  document.dispatchEvent(new CustomEvent("caos:languagechange",{detail:{language:lang}}));
 }
-let current="pt";try{current=localStorage.getItem("caos-language")||"pt"}catch(e){}
-s.addEventListener("change",()=>apply(s.value));apply(current);
+let current="pt";try{current=localStorage.getItem("caos-language-manual")||"pt"}catch(e){}
+s.addEventListener("change",e=>apply(s.value,{manual:!e.caosAuto}));apply(current);
 })();
