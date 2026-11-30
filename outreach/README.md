@@ -7,8 +7,8 @@
 - Pesquisar somente contatos comerciais/institucionais publicados pelo próprio site ou contatos que deram opt-in explícito.
 - Registrar a URL da página oficial onde o contato foi encontrado e a base do contato.
 - Respeitar imediatamente pedidos de não contato e manter uma lista de supressão antes de qualquer nova campanha.
-- A oferta piloto é US$ 20/mês ou US$ 200/ano, opcional. A permanência do link no catálogo não depende de pagamento.
-- Patrocínio compra apenas uma posição adicional claramente identificada; não compra ranking editorial, endosso, tráfego ou vendas.
+- A oferta opcional tem três modalidades: Founding Sponsor limitado, US$ 20 em pagamento único; Monthly Sponsor, US$ 20/mês; Annual Sponsor, US$ 200/ano. A permanência do link comum no catálogo não depende de pagamento.
+- Founding Sponsor oferece identificação de patrocinador durante a vida útil do diretório, sujeita às políticas editoriais, de segurança e qualidade dos links; não oferece posição permanente na homepage, exclusividade ou imunidade. Monthly e Annual oferecem uma posição adicional claramente identificada durante o período pago. Nenhum plano compra ranking editorial, endosso, tráfego ou vendas.
 - A automação comercial pode enviar somente mensagens individualizadas em baixo volume, após verificar a página oficial, o endereço profissional publicado, a pertinência e a base legal aplicável. Limite operacional: até 3 primeiras mensagens por dia e 15 por semana; nunca usar CC/BCC em lote.
 - Respeitar a lista de supressão e não enviar novos contatos após oposição, reclamação, bounce ou pedido de descadastro. Não fazer follow-up sem resposta que convide a continuar.
 - O script local descrito aqui continua sem enviar e-mails: ele exporta contatos e gera arquivos .eml para revisão. O envio automatizado é uma operação separada, via Gmail conectado, com os limites acima.
