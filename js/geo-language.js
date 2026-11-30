@@ -23,7 +23,7 @@
   };
   const countryLanguage={};
   Object.entries(COUNTRY_LANG).forEach(([lang,countries])=>{
-    countries.split(/\\s+/).forEach(country=>{countryLanguage[country]=lang});
+    countries.split(/\s+/).forEach(country=>{countryLanguage[country]=lang});
   });
   const get=key=>{try{return localStorage.getItem(key)}catch(_){return null}};
   const put=(key,value)=>{try{localStorage.setItem(key,value)}catch(_){}};
