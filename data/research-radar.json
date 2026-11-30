@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-29T16:18:27+00:00",
+  "updated_at": "2026-11-30T01:23:47+00:00",
   "window_days": 45,
   "sources": [
     "arXiv",
@@ -11,79 +11,83 @@
   "items": [
     {
       "area": "Inteligência artificial",
-      "title": "Development and external validation of machine learning models for predicting hypercapnic respiratory failure in ICU patients with COPD",
-      "published": "2026-11-29",
+      "title": "Machine Learning for Integrated Farmer Advisory and Marketplace Systems: A Literature Survey",
+      "published": "2026-11-30",
       "authors": [
-        "Yunpeng Wang",
-        "Fen Wu",
-        "Yumin Fu",
-        "Kai Sun",
-        "Jijing Zhao"
+        "Disha D S",
+        "Disha H Jain",
+        "Dhruhi Atykar",
+        "Parth Rawat",
+        "Vanishree ."
       ],
-      "url": "https://doi.org/10.1038/s41598-026-82926-4",
+      "url": "https://doi.org/10.22214/ijraset.2026.85645",
       "source": "Crossref",
-      "doi": "10.1038/s41598-026-82926-4",
-      "venue": "Scientific Reports"
+      "doi": "10.22214/ijraset.2026.85645",
+      "venue": "International Journal for Research in Applied Science and Engineering Technology"
     },
     {
       "area": "Linguagem e comunicação",
-      "title": "Perceptions of Organizational Injustice: Why and when Employees React With Negative Work-Related Behaviors",
-      "published": "2026-11-29",
+      "title": "Shared Decision-making in Atrial Fibrillation Anticoagulation Therapy: A Mixed-methods Analysis of Patient Knowledge, Risk Perception, and Treatment Preferences.",
+      "published": "2026-11-30",
       "authors": [
-        "Cen April Yue",
-        "Baobao Song",
-        "Weiting Tao",
-        "Tasnia Alam"
+        "Bansal R",
+        "Jyothis A",
+        "Kuthe S",
+        "Gohel UP"
       ],
-      "url": "https://doi.org/10.1177/08933189261513772",
-      "source": "Crossref",
-      "doi": "10.1177/08933189261513772",
-      "venue": "Management Communication Quarterly"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107634/",
+      "source": "PubMed",
+      "doi": "10.4103/aam.aam_972_26",
+      "venue": "Annals of African medicine"
     },
     {
       "area": "Robótica e sistemas autônomos",
-      "title": "PureChain Blood Matching System (P-BMS): a permissioned blockchain smart-contract framework for secure and auditable blood matching in healthcare systems",
-      "published": "2026-11-29",
+      "title": "Self-Sensing Liquid Crystal Elastomer Fibers with Dual-Stimuli Actuation for Feedback-Enabled Smart Fabrics.",
+      "published": "2026-11-30",
       "authors": [
-        "Chigozie Athanasius Nnadiekwe",
-        "Ikechi Saviour Igboanusi",
-        "Jonathan Mukisa Kalibbala",
-        "Jae-Min Lee",
-        "Dong Seong Kim"
+        "Zhang Y",
+        "Li M",
+        "Zhang X",
+        "Yao Y",
+        "Shao G",
+        "Bi S"
       ],
-      "url": "https://doi.org/10.7717/peerj-cs.4125",
-      "source": "Crossref",
-      "doi": "10.7717/peerj-cs.4125",
-      "venue": "PeerJ Computer Science"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106209/",
+      "source": "PubMed",
+      "doi": "10.1021/acsami.6c19017",
+      "venue": "ACS applied materials & interfaces"
     },
     {
       "area": "Biociências e saúde",
-      "title": "ASSESSMENT OF SOME BIOCHEMICAL MARKERS IN IRAQI PATIENTS WITH HELICOBACTER PYLORI INFECTIONS",
-      "published": "2026-11-29",
+      "title": "Omega-3-Driven Reprogramming of Host-Microbiome Genome-Epigenome-Metabolome Networks by Flaxseed-Enriched Fermented Sufu: An AI-Enabled Translational Genomics Framework for Precision Nutrition, Biomarker Discovery, and Clinical Management of Prediabetes and Metabolic Dysfunction-Associated Steatotic Liver Disease.",
+      "published": "2026-11-30",
       "authors": [
-        "Hind Mahmood Jumaah",
-        "Mohanad S. Al-Fayyadh",
-        "Amal S Naji"
+        "Saleem A",
+        "Niaz B",
+        "Imran A",
+        "Afzaal M"
       ],
-      "url": "https://doi.org/10.30574/msabp.2026.19.2.0081",
-      "source": "Crossref",
-      "doi": "10.30574/msabp.2026.19.2.0081",
-      "venue": "Magna Scientia Advanced Biology and Pharmacy"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107486/",
+      "source": "PubMed",
+      "doi": "10.4103/aam.aam_1108_26",
+      "venue": "Annals of African medicine"
     },
     {
       "area": "Terra, clima e espaço",
-      "title": "EVALUATION OF THE ANTHELMINTHIC EFFICACY OF &lt;i&gt;LAMIUM PURPUREUM &lt;/i&gt;LEAF EXTRACTS AGAINST &lt;i&gt;HAEMONCHUS CONTORTUS&lt;/i&gt;",
-      "published": "2026-11-29",
+      "title": "Indoor Humidity and Respiratory Health: Clinical Implications and Public Health Perspectives.",
+      "published": "2026-11-30",
       "authors": [
-        "H.H Sani",
-        "S.M Aliya",
-        "A.M Aisha",
-        "A.K Maigari"
+        "Prakash V",
+        "Tripathi A",
+        "Mishra S",
+        "Kumar H",
+        "Tiwari A",
+        "Arif M"
       ],
-      "url": "https://doi.org/10.46654/954r6955",
-      "source": "Crossref",
-      "doi": "10.46654/954r6955",
-      "venue": "Open Access Journal of Science Research"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107498/",
+      "source": "PubMed",
+      "doi": "10.4103/aam.aam_593_26",
+      "venue": "Annals of African medicine"
     }
   ],
   "source_health": {
