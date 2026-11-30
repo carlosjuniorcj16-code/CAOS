@@ -7,20 +7,36 @@
   const get=(key)=>{try{return localStorage.getItem(key)}catch(_){return null}};
   const put=(key,value)=>{try{localStorage.setItem(key,value)}catch(_){}};
   const manual=get(MANUAL_KEY);
-  if(manual) return;
+  const select=document.querySelector("#language, #caos-language, #lang");
+  if(select){
+    select.addEventListener("change",event=>{
+      if(!event.caosAuto) put(MANUAL_KEY,select.value);
+    });
+  }
 
   const apply=(lang)=>{
     if(get(MANUAL_KEY)) return;
     window.CAOS_GEO_LANGUAGE=lang;
-    const select=document.querySelector("#language, #caos-language, #lang");
-    if(!select) return;
-    if(!Array.from(select.options||[]).some(option=>option.value===lang)) return;
-    select.value=lang;
+    const target=document.querySelector("#language, #caos-language, #lang");
+    if(!target) return;
+    if(!Array.from(target.options||[]).some(option=>option.value===lang)) return;
+    target.value=lang;
     const event=new Event("change",{bubbles:true});
     event.caosAuto=true;
-    select.dispatchEvent(event);
+    target.dispatchEvent(event);
     document.documentElement.lang=lang==="pt"?"pt-BR":lang;
   };
+
+  if(manual){
+    if(select && Array.from(select.options||[]).some(option=>option.value===manual)){
+      select.value=manual;
+      const event=new Event("change",{bubbles:true});
+      event.caosAuto=true;
+      select.dispatchEvent(event);
+      document.documentElement.lang=manual==="pt"?"pt-BR":manual;
+    }
+    return;
+  }
 
   const cached=get(COUNTRY_KEY),checked=Number(get(CHECKED_KEY)||0);
   if(cached && Date.now()-checked<TTL){
