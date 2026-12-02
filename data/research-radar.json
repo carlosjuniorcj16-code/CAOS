@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T01:23:47+00:00",
+  "updated_at": "2026-12-02T04:32:35+00:00",
   "window_days": 45,
   "sources": [
     "arXiv",
@@ -11,115 +11,104 @@
   "items": [
     {
       "area": "Inteligência artificial",
-      "title": "Machine Learning for Integrated Farmer Advisory and Marketplace Systems: A Literature Survey",
-      "published": "2026-11-30",
+      "title": "Heterogeneous graph-driven deep reinforcement learning for human-centric job scheduling in Industry 5.0",
+      "published": "2026-12-02",
       "authors": [
-        "Disha D S",
-        "Disha H Jain",
-        "Dhruhi Atykar",
-        "Parth Rawat",
-        "Vanishree ."
+        "Monire Norouzi",
+        "Alireza Souri"
       ],
-      "url": "https://doi.org/10.22214/ijraset.2026.85645",
+      "url": "https://doi.org/10.1108/ijicc-07-2026-0740",
       "source": "Crossref",
-      "doi": "10.22214/ijraset.2026.85645",
-      "venue": "International Journal for Research in Applied Science and Engineering Technology"
+      "doi": "10.1108/ijicc-07-2026-0740",
+      "venue": "International Journal of Intelligent Computing and Cybernetics"
     },
     {
       "area": "Linguagem e comunicação",
-      "title": "Shared Decision-making in Atrial Fibrillation Anticoagulation Therapy: A Mixed-methods Analysis of Patient Knowledge, Risk Perception, and Treatment Preferences.",
-      "published": "2026-11-30",
+      "title": "Social Information Processing in Web-Based Therapeutic Communication via SiJaga-Jiwa to Support Medication Adherence in Mental Disorders",
+      "published": "2026-12-02",
       "authors": [
-        "Bansal R",
-        "Jyothis A",
-        "Kuthe S",
-        "Gohel UP"
+        "Wahyu Tirtoaji",
+        "Sri Wahyuningsih"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43107634/",
-      "source": "PubMed",
-      "doi": "10.4103/aam.aam_972_26",
-      "venue": "Annals of African medicine"
+      "url": "https://doi.org/10.61436/bsscd/v5i4.pp735-755",
+      "source": "Crossref",
+      "doi": "10.61436/bsscd/v5i4.pp735-755",
+      "venue": "Bulletin of Social Studies and Community Development"
     },
     {
       "area": "Robótica e sistemas autônomos",
-      "title": "Self-Sensing Liquid Crystal Elastomer Fibers with Dual-Stimuli Actuation for Feedback-Enabled Smart Fabrics.",
-      "published": "2026-11-30",
+      "title": "Regulating Unmanned Aircraft Systems for Airport Emergency Response: A Comparative Study of Indonesia and Malaysia",
+      "published": "2026-12-02",
       "authors": [
-        "Zhang Y",
-        "Li M",
-        "Zhang X",
-        "Yao Y",
-        "Shao G",
-        "Bi S"
+        "Ahmad Haqqi Annazali",
+        "Wardani Rizkianti",
+        "Diani Sadiawati"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43106209/",
-      "source": "PubMed",
-      "doi": "10.1021/acsami.6c19017",
-      "venue": "ACS applied materials & interfaces"
+      "url": "https://doi.org/10.25139/lex.v10i4.12914",
+      "source": "Crossref",
+      "doi": "10.25139/lex.v10i4.12914",
+      "venue": "Lex Journal : Kajian Hukum dan Keadilan"
     },
     {
       "area": "Biociências e saúde",
-      "title": "Omega-3-Driven Reprogramming of Host-Microbiome Genome-Epigenome-Metabolome Networks by Flaxseed-Enriched Fermented Sufu: An AI-Enabled Translational Genomics Framework for Precision Nutrition, Biomarker Discovery, and Clinical Management of Prediabetes and Metabolic Dysfunction-Associated Steatotic Liver Disease.",
-      "published": "2026-11-30",
+      "title": "Network-informed and explainable survival modelling for high-dimensional genomics data with application to breast cancer",
+      "published": "2026-12-02",
       "authors": [
-        "Saleem A",
-        "Niaz B",
-        "Imran A",
-        "Afzaal M"
+        "Daniel Ouso",
+        "Annabelle Nwaokorie",
+        "Luca Costabello"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43107486/",
-      "source": "PubMed",
-      "doi": "10.4103/aam.aam_1108_26",
-      "venue": "Annals of African medicine"
+      "url": "https://doi.org/10.1186/s44398-026-00040-x",
+      "source": "Crossref",
+      "doi": "10.1186/s44398-026-00040-x",
+      "venue": "BMC Artificial Intelligence"
     },
     {
       "area": "Terra, clima e espaço",
-      "title": "Indoor Humidity and Respiratory Health: Clinical Implications and Public Health Perspectives.",
-      "published": "2026-11-30",
+      "title": "Exploration and Preliminary Characterisation of Soil Fungi Isolates via the Tenebrio molitor Insect-Baiting Method in Agricultural Soils of North Sumatra",
+      "published": "2026-12-02",
       "authors": [
-        "Prakash V",
-        "Tripathi A",
-        "Mishra S",
-        "Kumar H",
-        "Tiwari A",
-        "Arif M"
+        "Arie Hapsani Hasan Basri",
+        "Lisnawita",
+        "Taufiq Bin Nur",
+        "Irda Safni"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43107498/",
-      "source": "PubMed",
-      "doi": "10.4103/aam.aam_593_26",
-      "venue": "Annals of African medicine"
+      "url": "https://doi.org/10.47836/pjtas.49.6.03",
+      "source": "Crossref",
+      "doi": "10.47836/pjtas.49.6.03",
+      "venue": "Pertanika Journal of Tropical Agricultural Science"
     }
   ],
   "source_health": {
-    "ai:arXiv": "ok",
+    "ai:arXiv": "error: HTTP Error 403: Forbidden",
     "ai:Europe PMC": "ok",
     "ai:PubMed": "ok",
     "ai:Crossref": "ok",
-    "language:arXiv": "ok",
+    "language:arXiv": "error: HTTP Error 403: Forbidden",
     "language:Europe PMC": "ok",
     "language:PubMed": "ok",
     "language:Crossref": "ok",
-    "robotics:arXiv": "ok",
+    "robotics:arXiv": "error: HTTP Error 403: Forbidden",
     "robotics:Europe PMC": "ok",
     "robotics:PubMed": "ok",
     "robotics:Crossref": "ok",
-    "biosciences:arXiv": "ok",
+    "biosciences:arXiv": "error: HTTP Error 403: Forbidden",
     "biosciences:Europe PMC": "ok",
     "biosciences:PubMed": "ok",
     "biosciences:Crossref": "ok",
-    "earth-space:arXiv": "ok",
+    "earth-space:arXiv": "error: HTTP Error 403: Forbidden",
     "earth-space:Europe PMC": "ok",
     "earth-space:PubMed": "ok",
     "earth-space:Crossref": "ok",
-    "datacenters:arXiv": "ok",
+    "datacenters:arXiv": "error: HTTP Error 403: Forbidden",
     "datacenters:Europe PMC": "ok",
     "datacenters:PubMed": "ok",
     "datacenters:Crossref": "ok",
-    "quantum:arXiv": "ok",
+    "quantum:arXiv": "error: HTTP Error 403: Forbidden",
     "quantum:Europe PMC": "ok",
     "quantum:PubMed": "ok",
     "quantum:Crossref": "ok",
-    "energy-thermo:arXiv": "ok",
+    "energy-thermo:arXiv": "error: HTTP Error 403: Forbidden",
     "energy-thermo:Europe PMC": "ok",
     "energy-thermo:PubMed": "ok",
     "energy-thermo:Crossref": "ok"

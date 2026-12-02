@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T01:23:47+00:00",
+  "updated_at": "2026-12-02T04:32:35+00:00",
   "window_days": 45,
   "method": "Recent bibliographic metadata from primary or scholarly index APIs; newest-first within each subject; no quality or popularity ranking.",
   "sources": [
@@ -16,76 +16,73 @@
       "items": [
         {
           "area": "Inteligência artificial",
-          "title": "Machine Learning for Integrated Farmer Advisory and Marketplace Systems: A Literature Survey",
-          "published": "2026-11-30",
+          "title": "Heterogeneous graph-driven deep reinforcement learning for human-centric job scheduling in Industry 5.0",
+          "published": "2026-12-02",
           "authors": [
-            "Disha D S",
-            "Disha H Jain",
-            "Dhruhi Atykar",
-            "Parth Rawat",
-            "Vanishree ."
+            "Monire Norouzi",
+            "Alireza Souri"
           ],
-          "url": "https://doi.org/10.22214/ijraset.2026.85645",
+          "url": "https://doi.org/10.1108/ijicc-07-2026-0740",
           "source": "Crossref",
-          "doi": "10.22214/ijraset.2026.85645",
-          "venue": "International Journal for Research in Applied Science and Engineering Technology"
+          "doi": "10.1108/ijicc-07-2026-0740",
+          "venue": "International Journal of Intelligent Computing and Cybernetics"
         },
         {
           "area": "Inteligência artificial",
-          "title": "DEVELOPMENT AND EVALUATION OF A WEB-BASED MODULAR LEARNING PROGRAM FOR COMPUTER TECHNOLOGY: BASIS FOR INSTRUCTIONAL INNOVATION",
-          "published": "2026-11-30",
+          "title": "PERAN PENDIDIKAN PESANTREN DALAM MEMBENTUK KEMATANGAN PSIKOLOGIS SANTRI: STUDI KASUS DI PONDOK PESANTREN SIDOGIRI",
+          "published": "2026-12-02",
           "authors": [
-            "Maryjane P. Davasol",
-            "Redjie D. Arcadio"
+            "Huda Nur Aziz",
+            "Fatimatul Laily",
+            "M. Rifqi Al Mahmudi"
           ],
-          "url": "https://doi.org/10.47760/cognizance.2026.v06i11.008",
+          "url": "https://doi.org/10.51878/learning.v5i4.17150",
           "source": "Crossref",
-          "doi": "10.47760/cognizance.2026.v06i11.008",
-          "venue": "Cognizance Journal of Multidisciplinary Studies"
+          "doi": "10.51878/learning.v5i4.17150",
+          "venue": "LEARNING : Jurnal Inovasi Penelitian Pendidikan dan Pembelajaran"
         },
         {
           "area": "Inteligência artificial",
-          "title": "MC-CRoMD: A Multi-channel Statistical Feature Extraction and Selection Framework for Lung and Colon Histopathological Image Classification Using Machine and Deep Learning",
-          "published": "2026-11-30",
+          "title": "Network-informed and explainable survival modelling for high-dimensional genomics data with application to breast cancer",
+          "published": "2026-12-02",
           "authors": [
-            "Mohammed Thajeel Abdullah",
-            "Raed Mohammed Hussein",
-            "Ashraf Sabri Waheed Alameri"
+            "Daniel Ouso",
+            "Annabelle Nwaokorie",
+            "Luca Costabello"
           ],
-          "url": "https://doi.org/10.22266/ijies2026.1130.02",
+          "url": "https://doi.org/10.1186/s44398-026-00040-x",
           "source": "Crossref",
-          "doi": "10.22266/ijies2026.1130.02",
-          "venue": "International Journal of Intelligent Engineering and Systems"
+          "doi": "10.1186/s44398-026-00040-x",
+          "venue": "BMC Artificial Intelligence"
         },
         {
           "area": "Inteligência artificial",
-          "title": "Food Waste Intelligence: A Predictive-Prescriptive Machine Learning Framework for Food Waste Reduction and Surplus Donation Analysis",
-          "published": "2026-11-30",
+          "title": "The Effect of Artificial Intelligence (AI) Utilization and Scaffolding Learning on Learning Independence through Learning Creativity as a Mediating Variable in Economics Learning among Tenth-Grade Students of SMA Negeri 4 Takalar",
+          "published": "2026-12-02",
           "authors": [
-            "Katikam Nikhitha",
-            "Nuligonda Lakshmi Pranay",
-            "Thirunagari Naga Praveena",
-            "Nakka Shiva",
-            "Jakka Manideep"
+            "Yolanda",
+            "Muhammad Hasan",
+            "Ratnah S"
           ],
-          "url": "https://doi.org/10.22214/ijraset.2026.85030",
+          "url": "https://doi.org/10.58578/mikailalsys.v4i3.12870",
           "source": "Crossref",
-          "doi": "10.22214/ijraset.2026.85030",
-          "venue": "International Journal for Research in Applied Science and Engineering Technology"
+          "doi": "10.58578/mikailalsys.v4i3.12870",
+          "venue": "Journal of Multidisciplinary Science: MIKAILALSYS"
         },
         {
           "area": "Inteligência artificial",
-          "title": "RNFL-Based Visual Field Denoising with DAE Auxiliary Learning for Precision Glaucoma Diagnosis",
-          "published": "2026-11-30",
+          "title": "ANALISIS HUKUM PELAKSANAAN SALAT DI KENDARAAN DALAM PERSPEKTIF FIKIH ISLAM: STUDI KEPUSTAKAAN TENTANG DALIL, TATA CARA, DAN RUKHSAH",
+          "published": "2026-12-02",
           "authors": [
-            "Jiwon Lee",
-            "Jiwoong Lee",
-            "Giltae Song"
+            "Yunita Sari",
+            "Mirna Fidiana",
+            "Ali Murtadzo",
+            "Jaenullah Jaenullah"
           ],
-          "url": "https://doi.org/10.5626/ktcp.2026.32.11.618",
+          "url": "https://doi.org/10.51878/learning.v7i1.17141",
           "source": "Crossref",
-          "doi": "10.5626/ktcp.2026.32.11.618",
-          "venue": "KIISE Transactions on Computing Practices"
+          "doi": "10.51878/learning.v7i1.17141",
+          "venue": "LEARNING : Jurnal Inovasi Penelitian Pendidikan dan Pembelajaran"
         }
       ]
     },
@@ -95,73 +92,74 @@
       "items": [
         {
           "area": "Linguagem e comunicação",
-          "title": "Shared Decision-making in Atrial Fibrillation Anticoagulation Therapy: A Mixed-methods Analysis of Patient Knowledge, Risk Perception, and Treatment Preferences.",
-          "published": "2026-11-30",
+          "title": "Social Information Processing in Web-Based Therapeutic Communication via SiJaga-Jiwa to Support Medication Adherence in Mental Disorders",
+          "published": "2026-12-02",
           "authors": [
-            "Bansal R",
-            "Jyothis A",
-            "Kuthe S",
-            "Gohel UP"
+            "Wahyu Tirtoaji",
+            "Sri Wahyuningsih"
           ],
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43107634/",
-          "source": "PubMed",
-          "doi": "10.4103/aam.aam_972_26",
-          "venue": "Annals of African medicine"
-        },
-        {
-          "area": "Linguagem e comunicação",
-          "title": "A Cross-sectional Study on Self-medication and Self-care Strategies Adopted by Medical Students for Dysmenorrhea.",
-          "published": "2026-11-30",
-          "authors": [
-            "Kuna BR",
-            "Jadhav PR",
-            "Erande P"
-          ],
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43107630/",
-          "source": "PubMed",
-          "doi": "10.4103/aam.aam_858_26",
-          "venue": "Annals of African medicine"
-        },
-        {
-          "area": "Linguagem e comunicação",
-          "title": "&lt;b&gt;فاعلية سلسلة \"العربيّة بين يديك\" في تنمية مهارات اللّغة الشّفويّة في ضوء معايير الإطار الأوروبيّ المرجعيّ المشترك&lt;/b&gt;",
-          "published": "2026-11-30",
-          "authors": [
-            "براءة يقظان حسين",
-            "ديمة حسن صابوني"
-          ],
-          "url": "https://doi.org/10.66773/f0f6g818",
+          "url": "https://doi.org/10.61436/bsscd/v5i4.pp735-755",
           "source": "Crossref",
-          "doi": "10.66773/f0f6g818",
-          "venue": "SCHOLAR"
+          "doi": "10.61436/bsscd/v5i4.pp735-755",
+          "venue": "Bulletin of Social Studies and Community Development"
         },
         {
           "area": "Linguagem e comunicação",
-          "title": "Trends in the Korean Language Examination for Grade 9 Civil Service Recruitment and Recommendations for Improvement - Focusing on the 2025-2026 Written Exam -",
-          "published": "2026-11-30",
+          "title": "Dissociation between neurometabolic and neurovascular responses at regional and network scales during a language task",
+          "published": "2026-12-02",
           "authors": [
-            "Jihyun Sim"
+            "Amélie Castiaux",
+            "Thibault Vanbutsele",
+            "Nicola Trotta",
+            "Antonin Rovai",
+            "Tim Coolen",
+            "Vincent Wens"
           ],
-          "url": "https://doi.org/10.54913/hn.2026.7.3.693",
+          "url": "https://doi.org/10.1007/s00259-026-08271-w",
           "source": "Crossref",
-          "doi": "10.54913/hn.2026.7.3.693",
-          "venue": "The Korean Society of Human and Nature"
+          "doi": "10.1007/s00259-026-08271-w",
+          "venue": "European Journal of Nuclear Medicine and Molecular Imaging"
         },
         {
           "area": "Linguagem e comunicação",
-          "title": "Language Learning Strategies and Self-Perception of English Proficiency as Predictors of Academic Self-Concept of College Students",
-          "published": "2026-11-30",
+          "title": "Multi-scale Action Recognition of Athletes Based on Fusion of Large Language Models and Graph Convolutional Neural Networks",
+          "published": "2026-12-02",
           "authors": [
-            "Edwin A. Acain",
-            "Eralyn S. Ambasan",
-            "Vic Grace D. Dico",
-            "Roselyn M. Ricaforte",
-            "Arabella Bianca L. Tubera"
+            "Yuan Liu",
+            "Hao Liu",
+            "Gautam Srivastava"
           ],
-          "url": "https://doi.org/10.47760/cognizance.2026.v06i11.026",
+          "url": "https://doi.org/10.1142/s0218001426500618",
           "source": "Crossref",
-          "doi": "10.47760/cognizance.2026.v06i11.026",
-          "venue": "Cognizance Journal of Multidisciplinary Studies"
+          "doi": "10.1142/s0218001426500618",
+          "venue": "International Journal of Pattern Recognition and Artificial Intelligence"
+        },
+        {
+          "area": "Linguagem e comunicação",
+          "title": "Carnival of Democracy: Collective Resistance and Political Thriller Conventions in 1987: When the Day Comes",
+          "published": "2026-12-02",
+          "authors": [
+            "Keren Liu"
+          ],
+          "url": "https://doi.org/10.22158/sll.v10n4p125",
+          "source": "Crossref",
+          "doi": "10.22158/sll.v10n4p125",
+          "venue": "Studies in Linguistics and Literature"
+        },
+        {
+          "area": "Linguagem e comunicação",
+          "title": "Benchmarking eleven large language models in osteological image-based anatomical identification: a cross-sectional study",
+          "published": "2026-12-02",
+          "authors": [
+            "Mehmet Ülkir",
+            "Bahattin Paslı",
+            "Tuğçe Taşkındere Abbasoğlu",
+            "Helin Yücedağ Gündoğdu"
+          ],
+          "url": "https://doi.org/10.1186/s12880-026-03071-y",
+          "source": "Crossref",
+          "doi": "10.1186/s12880-026-03071-y",
+          "venue": "BMC Medical Imaging"
         }
       ]
     },
@@ -171,79 +169,78 @@
       "items": [
         {
           "area": "Robótica e sistemas autônomos",
-          "title": "Self-Sensing Liquid Crystal Elastomer Fibers with Dual-Stimuli Actuation for Feedback-Enabled Smart Fabrics.",
-          "published": "2026-11-30",
+          "title": "Regulating Unmanned Aircraft Systems for Airport Emergency Response: A Comparative Study of Indonesia and Malaysia",
+          "published": "2026-12-02",
           "authors": [
-            "Zhang Y",
-            "Li M",
-            "Zhang X",
-            "Yao Y",
-            "Shao G",
-            "Bi S"
+            "Ahmad Haqqi Annazali",
+            "Wardani Rizkianti",
+            "Diani Sadiawati"
           ],
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43106209/",
-          "source": "PubMed",
-          "doi": "10.1021/acsami.6c19017",
-          "venue": "ACS applied materials & interfaces"
+          "url": "https://doi.org/10.25139/lex.v10i4.12914",
+          "source": "Crossref",
+          "doi": "10.25139/lex.v10i4.12914",
+          "venue": "Lex Journal : Kajian Hukum dan Keadilan"
         },
         {
           "area": "Robótica e sistemas autônomos",
-          "title": "Machine Learning for Integrated Farmer Advisory and Marketplace Systems: A Literature Survey",
-          "published": "2026-11-30",
+          "title": "Digital agriculture and farmers’ access to agricultural credit: empirical evidence from China",
+          "published": "2026-12-02",
           "authors": [
-            "Disha D S",
-            "Disha H Jain",
-            "Dhruhi Atykar",
-            "Parth Rawat",
-            "Vanishree ."
+            "Mingdong Zhou",
+            "Rashid Latief",
+            "Wenqing Guo",
+            "Lei Zhang"
           ],
-          "url": "https://doi.org/10.22214/ijraset.2026.85645",
+          "url": "https://doi.org/10.3389/fsufs.2026.1922528",
           "source": "Crossref",
-          "doi": "10.22214/ijraset.2026.85645",
-          "venue": "International Journal for Research in Applied Science and Engineering Technology"
+          "doi": "10.3389/fsufs.2026.1922528",
+          "venue": "Frontiers in Sustainable Food Systems"
         },
         {
           "area": "Robótica e sistemas autônomos",
-          "title": "CORAL-IDS: A Calibrated Risk Layer for Explainable, Open-world Intrusion Detection",
-          "published": "2026-11-30",
+          "title": "Freshness-Driven Online Collaborative Inference for Continuous Edge Vision Services",
+          "published": "2026-12-02",
           "authors": [
-            "Sarah Hikmat khaled",
-            "Russl Hussein Hasan",
-            "Ali Talib Mohan",
-            "Ali saif aldeen Aubaid Khioon"
+            "Zhenyu Wang",
+            "Mingyi Liu",
+            "Pan Li",
+            "Junxiong Lin",
+            "Tian-Yu Zuo",
+            "Kai Di"
           ],
-          "url": "https://doi.org/10.22266/ijies2026.1130.82",
+          "url": "https://doi.org/10.1142/s0218843026400058",
           "source": "Crossref",
-          "doi": "10.22266/ijies2026.1130.82",
-          "venue": "International Journal of Intelligent Engineering and Systems"
+          "doi": "10.1142/s0218843026400058",
+          "venue": "International Journal of Cooperative Information Systems"
         },
         {
           "area": "Robótica e sistemas autônomos",
-          "title": "MC-CRoMD: A Multi-channel Statistical Feature Extraction and Selection Framework for Lung and Colon Histopathological Image Classification Using Machine and Deep Learning",
-          "published": "2026-11-30",
+          "title": "<b>Real-time all-link load control and cybersecurity collaboration for smart grid big data monitoring and heterogeneous data analytics</b>",
+          "published": "2026-12-02",
           "authors": [
-            "Mohammed Thajeel Abdullah",
-            "Raed Mohammed Hussein",
-            "Ashraf Sabri Waheed Alameri"
+            "Xin Wen"
           ],
-          "url": "https://doi.org/10.22266/ijies2026.1130.02",
+          "url": "https://doi.org/10.1515/ijeeps-2026-0374",
           "source": "Crossref",
-          "doi": "10.22266/ijies2026.1130.02",
-          "venue": "International Journal of Intelligent Engineering and Systems"
+          "doi": "10.1515/ijeeps-2026-0374",
+          "venue": "International Journal of Emerging Electric Power Systems"
         },
         {
           "area": "Robótica e sistemas autônomos",
-          "title": "Context-aware Multi-stream Adaptive CNN for Emotion Recognition",
-          "published": "2026-11-30",
+          "title": "Linking systems-level redox measurements of oxidative stress to psychiatric symptomology",
+          "published": "2026-12-02",
           "authors": [
-            "Abha Jain",
-            "Rajiv Singh",
-            "Swati Nigam"
+            "Eunkyoung Kim",
+            "Kaitlyn Ro",
+            "Sidney L. Murray",
+            "Shuo Chen",
+            "William E. Bentley",
+            "Deanna L. Kelly"
           ],
-          "url": "https://doi.org/10.22266/ijies2026.1130.29",
+          "url": "https://doi.org/10.1038/s41598-026-80447-8",
           "source": "Crossref",
-          "doi": "10.22266/ijies2026.1130.29",
-          "venue": "International Journal of Intelligent Engineering and Systems"
+          "doi": "10.1038/s41598-026-80447-8",
+          "venue": "Scientific Reports"
         }
       ]
     },
@@ -253,78 +250,81 @@
       "items": [
         {
           "area": "Biociências e saúde",
-          "title": "Omega-3-Driven Reprogramming of Host-Microbiome Genome-Epigenome-Metabolome Networks by Flaxseed-Enriched Fermented Sufu: An AI-Enabled Translational Genomics Framework for Precision Nutrition, Biomarker Discovery, and Clinical Management of Prediabetes and Metabolic Dysfunction-Associated Steatotic Liver Disease.",
-          "published": "2026-11-30",
+          "title": "Network-informed and explainable survival modelling for high-dimensional genomics data with application to breast cancer",
+          "published": "2026-12-02",
           "authors": [
-            "Saleem A",
-            "Niaz B",
-            "Imran A",
-            "Afzaal M"
+            "Daniel Ouso",
+            "Annabelle Nwaokorie",
+            "Luca Costabello"
           ],
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43107486/",
-          "source": "PubMed",
-          "doi": "10.4103/aam.aam_1108_26",
-          "venue": "Annals of African medicine"
+          "url": "https://doi.org/10.1186/s44398-026-00040-x",
+          "source": "Crossref",
+          "doi": "10.1186/s44398-026-00040-x",
+          "venue": "BMC Artificial Intelligence"
         },
         {
           "area": "Biociências e saúde",
-          "title": "Two-pool model for calcium-induced-calcium release in a starburst amacrine cell",
-          "published": "2026-11-30",
+          "title": "Comparative transcriptomics across six bivalve species identifies candidate genes associated with siphon development in the razor clam Sinonovacula constricta",
+          "published": "2026-12-02",
           "authors": [
-            "Nicolangelo Iannella",
-            "Roman R. Poznanski"
+            "Siqing Chao",
+            "Jiachen Li",
+            "Liyuan Lv",
+            "Hanhan Yao",
+            "Yinghui Dong"
           ],
-          "url": "https://doi.org/10.56280/1779161498",
+          "url": "https://doi.org/10.1186/s12864-026-13624-8",
           "source": "Crossref",
-          "doi": "10.56280/1779161498",
-          "venue": "Journal of Multiscale Neuroscience"
+          "doi": "10.1186/s12864-026-13624-8",
+          "venue": "BMC Genomics"
         },
         {
           "area": "Biociências e saúde",
-          "title": "Micro- and nanoplastics in agricultural soils: impacts on soil functions, microbial dynamics, and plant health",
-          "published": "2026-11-30",
+          "title": "RNA-binding protein Sex-lethal controls multilayered transcript processing and represses X-linked gene translation",
+          "published": "2026-12-02",
           "authors": [
-            "Ayesha Imran",
-            "Zeeshan Khan",
-            "Hamza Iftikhar",
-            "Maria Hameed",
-            "Noor Fatima",
-            "Swaira Rafique"
+            "An-Min Liang",
+            "Hao-Yang Ang",
+            "Zhan Ding",
+            "Fang-Yuan Duan",
+            "Xiao-Di Tang",
+            "Jia-Le Yue"
           ],
-          "url": "https://doi.org/10.1071/fp26043",
+          "url": "https://doi.org/10.1186/s13059-026-04368-5",
           "source": "Crossref",
-          "doi": "10.1071/fp26043",
-          "venue": "Functional Plant Biology"
+          "doi": "10.1186/s13059-026-04368-5",
+          "venue": "Genome Biology"
         },
         {
           "area": "Biociências e saúde",
-          "title": "Examining the olfactory landscape of fear in deer: a systematic review",
-          "published": "2026-11-30",
+          "title": "Photodynamic stress drives acute defense and adaptation in Escherichia coli",
+          "published": "2026-12-02",
           "authors": [
-            "Juan Ignacio Ramirez",
-            "Natalie Herdoiza"
+            "Natalia Burzyńska-Młotkowska",
+            "Michał Wojciech Szcześniak",
+            "Mariusz Grinholc"
           ],
-          "url": "https://doi.org/10.1007/s42991-026-00640-0",
+          "url": "https://doi.org/10.1186/s12915-026-02814-1",
           "source": "Crossref",
-          "doi": "10.1007/s42991-026-00640-0",
-          "venue": "Mammalian Biology"
+          "doi": "10.1186/s12915-026-02814-1",
+          "venue": "BMC Biology"
         },
         {
           "area": "Biociências e saúde",
-          "title": "Prevalence of hepatitis delta virus (HDV) among hepatitis B surface antigen (HBsAg)-positive blood donors followed at the Blood Donor Medical Follow-up Centre (CMSDS) in Cte dIvoire",
-          "published": "2026-11-30",
+          "title": "Wolbachia-mediated dengue control remains robust under insecticide stress in Aedes aegypti",
+          "published": "2026-12-02",
           "authors": [
-            "Renaud Dechi Jacques",
-            "Jeanne Armand Ake Aya",
-            "Kabore Saydou",
-            "Philippe N'Din Jean-Louis",
-            "Moussa Salimata",
-            "Oura Doris"
+            "Benjamin Dupuis",
+            "Laurence Mousson",
+            "Marie Vazeille",
+            "Chloé Bohers",
+            "Sosiasi Kilama",
+            "Nicolas Pocquet"
           ],
-          "url": "https://doi.org/10.5897/ijgmb2026.0237",
+          "url": "https://doi.org/10.1038/s42003-026-11414-2",
           "source": "Crossref",
-          "doi": "10.5897/ijgmb2026.0237",
-          "venue": "International Journal of Genetics and Molecular Biology"
+          "doi": "10.1038/s42003-026-11414-2",
+          "venue": "Communications Biology"
         }
       ]
     },
@@ -334,82 +334,81 @@
       "items": [
         {
           "area": "Terra, clima e espaço",
-          "title": "Indoor Humidity and Respiratory Health: Clinical Implications and Public Health Perspectives.",
-          "published": "2026-11-30",
+          "title": "Exploration and Preliminary Characterisation of Soil Fungi Isolates via the Tenebrio molitor Insect-Baiting Method in Agricultural Soils of North Sumatra",
+          "published": "2026-12-02",
           "authors": [
-            "Prakash V",
-            "Tripathi A",
-            "Mishra S",
-            "Kumar H",
-            "Tiwari A",
-            "Arif M"
+            "Arie Hapsani Hasan Basri",
+            "Lisnawita",
+            "Taufiq Bin Nur",
+            "Irda Safni"
           ],
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43107498/",
-          "source": "PubMed",
-          "doi": "10.4103/aam.aam_593_26",
-          "venue": "Annals of African medicine"
+          "url": "https://doi.org/10.47836/pjtas.49.6.03",
+          "source": "Crossref",
+          "doi": "10.47836/pjtas.49.6.03",
+          "venue": "Pertanika Journal of Tropical Agricultural Science"
         },
         {
           "area": "Terra, clima e espaço",
-          "title": "Paracetamol (Acetaminophen): Clinical Applications, Safety Profile and Toxicity",
-          "published": "2026-11-30",
+          "title": "<i>Gaia</i> Data Release 4. Characterising the variability of young stellar objects",
+          "published": "2026-12-02",
           "authors": [
-            "Sangram Vijay Bagal",
-            "Suraj Ratilal Gavade",
-            "Sarang Shankar Virkar",
-            "Nilesh Patole"
+            "M. Audard",
+            "M. Madarász",
+            "J. Roquette",
+            "M. Szilágyi",
+            "G. Marton",
+            "T. Juhász"
           ],
-          "url": "https://doi.org/10.22214/ijraset.2026.85623",
+          "url": "https://doi.org/10.1051/0004-6361/202663227",
           "source": "Crossref",
-          "doi": "10.22214/ijraset.2026.85623",
-          "venue": "International Journal for Research in Applied Science and Engineering Technology"
+          "doi": "10.1051/0004-6361/202663227",
+          "venue": "Astronomy &amp; Astrophysics"
         },
         {
           "area": "Terra, clima e espaço",
-          "title": "AI-Based Optimization of Residential Building Layout for Energy Efficiency",
-          "published": "2026-11-30",
+          "title": "<i>Gaia</i> Data Release 4: The bottom of the main sequence",
+          "published": "2026-12-02",
           "authors": [
-            "Vishal Raj",
-            "Prince Agrawal",
-            "Sachin Mavai",
-            "Mr Farhan Rahman"
+            "L. M. Sarro",
+            "R. L. Smart",
+            "A. Mohandasan",
+            "A. C. Lanzafame",
+            "U. Abbas",
+            "C. A. L. Bailer-Jones"
           ],
-          "url": "https://doi.org/10.22214/ijraset.2026.85602",
+          "url": "https://doi.org/10.1051/0004-6361/202663115",
           "source": "Crossref",
-          "doi": "10.22214/ijraset.2026.85602",
-          "venue": "International Journal for Research in Applied Science and Engineering Technology"
+          "doi": "10.1051/0004-6361/202663115",
+          "venue": "Astronomy &amp; Astrophysics"
         },
         {
           "area": "Terra, clima e espaço",
-          "title": "Machine Learning for Integrated Farmer Advisory and Marketplace Systems: A Literature Survey",
-          "published": "2026-11-30",
+          "title": "Randomness-aware multiscale models of glioma invasion and treatment",
+          "published": "2026-12-02",
           "authors": [
-            "Disha D S",
-            "Disha H Jain",
-            "Dhruhi Atykar",
-            "Parth Rawat",
-            "Vanishree ."
+            "Martina Conte",
+            "Sandesh Athni Hiremath",
+            "Christina Surulescu"
           ],
-          "url": "https://doi.org/10.22214/ijraset.2026.85645",
+          "url": "https://doi.org/10.1098/rspa.2026.0118",
           "source": "Crossref",
-          "doi": "10.22214/ijraset.2026.85645",
-          "venue": "International Journal for Research in Applied Science and Engineering Technology"
+          "doi": "10.1098/rspa.2026.0118",
+          "venue": "Proceedings of the Royal Society A Mathematical Physical and Engineering Science"
         },
         {
           "area": "Terra, clima e espaço",
-          "title": "LifeLink: An AI-Assisted, Explainable Organ Transplant Matching and Smart Priority-Queue Platform",
-          "published": "2026-11-30",
+          "title": "Ubiquitin Gene Diversity in Different Populations of Javanese Medaka (Oryzias javanicus) from Peninsular Malaysia",
+          "published": "2026-12-02",
           "authors": [
-            "Varun Kumar R",
-            "Vinay K",
-            "Chethan Gowda D S",
-            "Karthik R",
-            "Mr. Harish Kumar M"
+            "Mengxuan Chu",
+            "Nurul Izza Ab Ghani",
+            "Rosimah Nulit",
+            "Ahmad Ismail"
           ],
-          "url": "https://doi.org/10.22214/ijraset.2026.85488",
+          "url": "https://doi.org/10.47836/pjtas.49.6.10",
           "source": "Crossref",
-          "doi": "10.22214/ijraset.2026.85488",
-          "venue": "International Journal for Research in Applied Science and Engineering Technology"
+          "doi": "10.47836/pjtas.49.6.10",
+          "venue": "Pertanika Journal of Tropical Agricultural Science"
         }
       ]
     },
@@ -419,77 +418,78 @@
       "items": [
         {
           "area": "Data centers e infraestrutura computacional",
-          "title": "Performance Evaluation and Life Prediction of Shell-and-Tube Heat Exchanger for Hydrogen Fuel Cell Systems through Coupled Thermal-Fluid-Structural Analysis",
-          "published": "2026-11-30",
+          "title": "Heterogeneous graph-driven deep reinforcement learning for human-centric job scheduling in Industry 5.0",
+          "published": "2026-12-02",
           "authors": [
-            "Seung Gyeong Jeon",
-            "Sun Ha Kang",
-            "Chung Ho Choi",
-            "Jung Gu Choi",
-            "Tae-Min Kim",
-            "Shi-Young Beck"
+            "Monire Norouzi",
+            "Alireza Souri"
           ],
-          "url": "https://doi.org/10.3795/ksme-a.2026.50.11.871",
+          "url": "https://doi.org/10.1108/ijicc-07-2026-0740",
           "source": "Crossref",
-          "doi": "10.3795/ksme-a.2026.50.11.871",
-          "venue": "Transactions of the Korean Society of Mechanical Engineers - A"
+          "doi": "10.1108/ijicc-07-2026-0740",
+          "venue": "International Journal of Intelligent Computing and Cybernetics"
         },
         {
           "area": "Data centers e infraestrutura computacional",
-          "title": "RNFL-Based Visual Field Denoising with DAE Auxiliary Learning for Precision Glaucoma Diagnosis",
-          "published": "2026-11-30",
+          "title": "<i>Gaia</i> Data Release 4. Characterising the variability of young stellar objects",
+          "published": "2026-12-02",
           "authors": [
-            "Jiwon Lee",
-            "Jiwoong Lee",
-            "Giltae Song"
+            "M. Audard",
+            "M. Madarász",
+            "J. Roquette",
+            "M. Szilágyi",
+            "G. Marton",
+            "T. Juhász"
           ],
-          "url": "https://doi.org/10.5626/ktcp.2026.32.11.618",
+          "url": "https://doi.org/10.1051/0004-6361/202663227",
           "source": "Crossref",
-          "doi": "10.5626/ktcp.2026.32.11.618",
-          "venue": "KIISE Transactions on Computing Practices"
+          "doi": "10.1051/0004-6361/202663227",
+          "venue": "Astronomy &amp; Astrophysics"
         },
         {
           "area": "Data centers e infraestrutura computacional",
-          "title": "Managing risks – a barrier management methodology for the facility management of hyperscale data centers",
-          "published": "2026-11-30",
+          "title": "<i>Gaia</i> Data Release 4: The bottom of the main sequence",
+          "published": "2026-12-02",
           "authors": [
-            "Juergen Bieser",
-            "Hans-Joachim Bargstaedt",
-            "Björn-Martin Kurzrock"
+            "L. M. Sarro",
+            "R. L. Smart",
+            "A. Mohandasan",
+            "A. C. Lanzafame",
+            "U. Abbas",
+            "C. A. L. Bailer-Jones"
           ],
-          "url": "https://doi.org/10.1108/f-01-2026-0010",
+          "url": "https://doi.org/10.1051/0004-6361/202663115",
           "source": "Crossref",
-          "doi": "10.1108/f-01-2026-0010",
-          "venue": "Facilities"
+          "doi": "10.1051/0004-6361/202663115",
+          "venue": "Astronomy &amp; Astrophysics"
         },
         {
           "area": "Data centers e infraestrutura computacional",
-          "title": "A Scalable Real-Time IoT Sensor Data Ingestion and Analytics Platform Using MQTT, Apache Kafka, and Google Cloud SQL",
-          "published": "2026-11-30",
+          "title": "Research on a Shape Inversion Method for Airfoil Thin Plates Based on FBG and Data-Driven",
+          "published": "2026-12-02",
           "authors": [
-            "Tanmay Gardi",
-            "Shailendra Pandit",
-            "Ashlesha Salunke",
-            "Aryan Ekhe",
-            "Prof. Kavita Sharma"
+            "Huifeng Wu",
+            "Rui Dong",
+            "Yanjun Jiang",
+            "Bingtuan Dong"
           ],
-          "url": "https://doi.org/10.22214/ijraset.2026.85826",
+          "url": "https://doi.org/10.1007/s42405-026-01334-0",
           "source": "Crossref",
-          "doi": "10.22214/ijraset.2026.85826",
-          "venue": "International Journal for Research in Applied Science and Engineering Technology"
+          "doi": "10.1007/s42405-026-01334-0",
+          "venue": "International Journal of Aeronautical and Space Sciences"
         },
         {
           "area": "Data centers e infraestrutura computacional",
-          "title": "Personal Data as an Object of Property Rights under Indonesian Law: Reconciling Civil Law Ownership with Personal Data Protection",
-          "published": "2026-11-30",
+          "title": "Zooming into Chromatin Reorganization: Real-Time Condensin-Mediated DNA Remodeling Visualized Using High-Speed Atomic Force Microscopy",
+          "published": "2026-12-02",
           "authors": [
-            "Hanif Nur Widhiyanti",
-            "Diah Pawestri Maharani"
+            "Keesiang Lim",
+            "Richard W. Wong"
           ],
-          "url": "https://doi.org/10.25139/lex.v10i4.13124",
+          "url": "https://doi.org/10.1021/acsnano.6c12934",
           "source": "Crossref",
-          "doi": "10.25139/lex.v10i4.13124",
-          "venue": "Lex Journal : Kajian Hukum dan Keadilan"
+          "doi": "10.1021/acsnano.6c12934",
+          "venue": "ACS Nano"
         }
       ]
     },
@@ -499,75 +499,76 @@
       "items": [
         {
           "area": "Computação e informação quânticas",
-          "title": "RNFL-Based Visual Field Denoising with DAE Auxiliary Learning for Precision Glaucoma Diagnosis",
-          "published": "2026-11-30",
+          "title": "Heterogeneous graph-driven deep reinforcement learning for human-centric job scheduling in Industry 5.0",
+          "published": "2026-12-02",
           "authors": [
-            "Jiwon Lee",
-            "Jiwoong Lee",
-            "Giltae Song"
+            "Monire Norouzi",
+            "Alireza Souri"
           ],
-          "url": "https://doi.org/10.5626/ktcp.2026.32.11.618",
+          "url": "https://doi.org/10.1108/ijicc-07-2026-0740",
           "source": "Crossref",
-          "doi": "10.5626/ktcp.2026.32.11.618",
-          "venue": "KIISE Transactions on Computing Practices"
+          "doi": "10.1108/ijicc-07-2026-0740",
+          "venue": "International Journal of Intelligent Computing and Cybernetics"
         },
         {
           "area": "Computação e informação quânticas",
-          "title": "Attribution Matters: Recovering Hidden Contributions through CARE-Aligned Annotation",
-          "published": "2026-11-30",
+          "title": "Simulation based evaluation of an integrated post quantum cryptography and trust aware mesh framework for IoT networks",
+          "published": "2026-12-02",
           "authors": [
-            "JJ Dearborn",
-            "Peter Cornwell",
-            "Kate Simpson",
-            "Martin Kalfatovic",
-            "Dmitry Mozzherin",
-            "Tom Lamberty"
+            "Altahir Saad Ahmed",
+            "Ali Raza",
+            "Abed Saif Ahmed Alghawli",
+            "Suzan Hassan Bakhit",
+            "Muhammad Farman"
           ],
-          "url": "https://doi.org/10.3897/biss.10.223554",
+          "url": "https://doi.org/10.1038/s41598-026-81897-w",
           "source": "Crossref",
-          "doi": "10.3897/biss.10.223554",
-          "venue": "Biodiversity Information Science and Standards"
+          "doi": "10.1038/s41598-026-81897-w",
+          "venue": "Scientific Reports"
         },
         {
           "area": "Computação e informação quânticas",
-          "title": "Stepwise Performance Evaluation and Same-Mask Analysis of Lazy Preprocessing in a Standalone Windows DICOM CT Viewer",
-          "published": "2026-11-30",
+          "title": "Social Information Processing in Web-Based Therapeutic Communication via SiJaga-Jiwa to Support Medication Adherence in Mental Disorders",
+          "published": "2026-12-02",
           "authors": [
-            "Nahyeon Kwon",
-            "Dael Jeong",
-            "Kyuman Lee"
+            "Wahyu Tirtoaji",
+            "Sri Wahyuningsih"
           ],
-          "url": "https://doi.org/10.29056/jncist.2026.11.03",
+          "url": "https://doi.org/10.61436/bsscd/v5i4.pp735-755",
           "source": "Crossref",
-          "doi": "10.29056/jncist.2026.11.03",
-          "venue": "Journal of Next-generation Convergence Information Services Technology"
+          "doi": "10.61436/bsscd/v5i4.pp735-755",
+          "venue": "Bulletin of Social Studies and Community Development"
         },
         {
           "area": "Computação e informação quânticas",
-          "title": "A Survey of Algorithms for the Traveling Salesman Problem: From Classical Methods to Neural and Generative Solvers",
-          "published": "2026-11-30",
+          "title": "Freshness-Driven Online Collaborative Inference for Continuous Edge Vision Services",
+          "published": "2026-12-02",
           "authors": [
-            "Wonjae Kim",
-            "Dongoo Lee"
+            "Zhenyu Wang",
+            "Mingyi Liu",
+            "Pan Li",
+            "Junxiong Lin",
+            "Tian-Yu Zuo",
+            "Kai Di"
           ],
-          "url": "https://doi.org/10.5626/jok.2026.53.11.1158",
+          "url": "https://doi.org/10.1142/s0218843026400058",
           "source": "Crossref",
-          "doi": "10.5626/jok.2026.53.11.1158",
-          "venue": "Journal of KIISE"
+          "doi": "10.1142/s0218843026400058",
+          "venue": "International Journal of Cooperative Information Systems"
         },
         {
           "area": "Computação e informação quânticas",
-          "title": "Optimization Prediction of Differentiated Thyroid Cancer Using Machine Learning Algorithms and Hyperparameter Tuning",
-          "published": "2026-11-30",
+          "title": "The influence of open-source software sustainability on the service sustainability in the Bangladesh University libraries",
+          "published": "2026-12-02",
           "authors": [
-            "Rizal Habibulloh",
-            "Budiman",
-            "Darsiti"
+            "Nur Ahammad",
+            "Farrah Diana Saiful Bahry",
+            "Haslinda Binti Husaini"
           ],
-          "url": "https://doi.org/10.65780/bima.v2i1.30",
+          "url": "https://doi.org/10.1108/idd-11-2025-0295",
           "source": "Crossref",
-          "doi": "10.65780/bima.v2i1.30",
-          "venue": "Bulletin of Intelligent Machines and Algorithms"
+          "doi": "10.1108/idd-11-2025-0295",
+          "venue": "Information Discovery and Delivery"
         }
       ]
     },
@@ -577,113 +578,109 @@
       "items": [
         {
           "area": "Energia, termodinâmica e sistemas complexos",
-          "title": "High-Entropy P2-Type Layered Oxide Cathodes for Fast and Durable Sodium-Ion Batteries.",
-          "published": "2026-11-30",
+          "title": "Regulating Unmanned Aircraft Systems for Airport Emergency Response: A Comparative Study of Indonesia and Malaysia",
+          "published": "2026-12-02",
           "authors": [
-            "Kim J",
-            "Thanwisai P",
-            "Yang S",
-            "Liu G",
-            "Zhong Y",
-            "Hou J"
+            "Ahmad Haqqi Annazali",
+            "Wardani Rizkianti",
+            "Diani Sadiawati"
           ],
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43106189/",
-          "source": "PubMed",
-          "doi": "10.1021/acsami.6c18020",
-          "venue": "ACS applied materials & interfaces"
+          "url": "https://doi.org/10.25139/lex.v10i4.12914",
+          "source": "Crossref",
+          "doi": "10.25139/lex.v10i4.12914",
+          "venue": "Lex Journal : Kajian Hukum dan Keadilan"
         },
         {
           "area": "Energia, termodinâmica e sistemas complexos",
-          "title": "Machine Learning for Integrated Farmer Advisory and Marketplace Systems: A Literature Survey",
-          "published": "2026-11-30",
+          "title": "Digital agriculture and farmers’ access to agricultural credit: empirical evidence from China",
+          "published": "2026-12-02",
           "authors": [
-            "Disha D S",
-            "Disha H Jain",
-            "Dhruhi Atykar",
-            "Parth Rawat",
-            "Vanishree ."
+            "Mingdong Zhou",
+            "Rashid Latief",
+            "Wenqing Guo",
+            "Lei Zhang"
           ],
-          "url": "https://doi.org/10.22214/ijraset.2026.85645",
+          "url": "https://doi.org/10.3389/fsufs.2026.1922528",
           "source": "Crossref",
-          "doi": "10.22214/ijraset.2026.85645",
-          "venue": "International Journal for Research in Applied Science and Engineering Technology"
+          "doi": "10.3389/fsufs.2026.1922528",
+          "venue": "Frontiers in Sustainable Food Systems"
         },
         {
           "area": "Energia, termodinâmica e sistemas complexos",
-          "title": "CORAL-IDS: A Calibrated Risk Layer for Explainable, Open-world Intrusion Detection",
-          "published": "2026-11-30",
+          "title": "ESG Disclosure, Intellectual Capital, and Firm Value: The Role of Earnings Management as Variables Moderation in Energy Sector Companies 2022-2024",
+          "published": "2026-12-02",
           "authors": [
-            "Sarah Hikmat khaled",
-            "Russl Hussein Hasan",
-            "Ali Talib Mohan",
-            "Ali saif aldeen Aubaid Khioon"
+            "Astrini Aning Widoretno",
+            "Angela Febriana Susilo"
           ],
-          "url": "https://doi.org/10.22266/ijies2026.1130.82",
+          "url": "https://doi.org/10.32722/account.v13i2.8534",
           "source": "Crossref",
-          "doi": "10.22266/ijies2026.1130.82",
-          "venue": "International Journal of Intelligent Engineering and Systems"
+          "doi": "10.32722/account.v13i2.8534",
+          "venue": "account"
         },
         {
           "area": "Energia, termodinâmica e sistemas complexos",
-          "title": "MC-CRoMD: A Multi-channel Statistical Feature Extraction and Selection Framework for Lung and Colon Histopathological Image Classification Using Machine and Deep Learning",
-          "published": "2026-11-30",
+          "title": "Freshness-Driven Online Collaborative Inference for Continuous Edge Vision Services",
+          "published": "2026-12-02",
           "authors": [
-            "Mohammed Thajeel Abdullah",
-            "Raed Mohammed Hussein",
-            "Ashraf Sabri Waheed Alameri"
+            "Zhenyu Wang",
+            "Mingyi Liu",
+            "Pan Li",
+            "Junxiong Lin",
+            "Tian-Yu Zuo",
+            "Kai Di"
           ],
-          "url": "https://doi.org/10.22266/ijies2026.1130.02",
+          "url": "https://doi.org/10.1142/s0218843026400058",
           "source": "Crossref",
-          "doi": "10.22266/ijies2026.1130.02",
-          "venue": "International Journal of Intelligent Engineering and Systems"
+          "doi": "10.1142/s0218843026400058",
+          "venue": "International Journal of Cooperative Information Systems"
         },
         {
           "area": "Energia, termodinâmica e sistemas complexos",
-          "title": "Context-aware Multi-stream Adaptive CNN for Emotion Recognition",
-          "published": "2026-11-30",
+          "title": "Stance-taking in U.S. energy politics: a comparative corpus-based critical discourse analysis of the Biden and Trump administrations",
+          "published": "2026-12-02",
           "authors": [
-            "Abha Jain",
-            "Rajiv Singh",
-            "Swati Nigam"
+            "Ruixi Sun",
+            "Xiufeng Zhao"
           ],
-          "url": "https://doi.org/10.22266/ijies2026.1130.29",
+          "url": "https://doi.org/10.1515/jwl-2026-0060",
           "source": "Crossref",
-          "doi": "10.22266/ijies2026.1130.29",
-          "venue": "International Journal of Intelligent Engineering and Systems"
+          "doi": "10.1515/jwl-2026-0060",
+          "venue": "Journal of World Languages"
         }
       ]
     }
   ],
   "source_health": {
-    "ai:arXiv": "ok",
+    "ai:arXiv": "error: HTTP Error 403: Forbidden",
     "ai:Europe PMC": "ok",
     "ai:PubMed": "ok",
     "ai:Crossref": "ok",
-    "language:arXiv": "ok",
+    "language:arXiv": "error: HTTP Error 403: Forbidden",
     "language:Europe PMC": "ok",
     "language:PubMed": "ok",
     "language:Crossref": "ok",
-    "robotics:arXiv": "ok",
+    "robotics:arXiv": "error: HTTP Error 403: Forbidden",
     "robotics:Europe PMC": "ok",
     "robotics:PubMed": "ok",
     "robotics:Crossref": "ok",
-    "biosciences:arXiv": "ok",
+    "biosciences:arXiv": "error: HTTP Error 403: Forbidden",
     "biosciences:Europe PMC": "ok",
     "biosciences:PubMed": "ok",
     "biosciences:Crossref": "ok",
-    "earth-space:arXiv": "ok",
+    "earth-space:arXiv": "error: HTTP Error 403: Forbidden",
     "earth-space:Europe PMC": "ok",
     "earth-space:PubMed": "ok",
     "earth-space:Crossref": "ok",
-    "datacenters:arXiv": "ok",
+    "datacenters:arXiv": "error: HTTP Error 403: Forbidden",
     "datacenters:Europe PMC": "ok",
     "datacenters:PubMed": "ok",
     "datacenters:Crossref": "ok",
-    "quantum:arXiv": "ok",
+    "quantum:arXiv": "error: HTTP Error 403: Forbidden",
     "quantum:Europe PMC": "ok",
     "quantum:PubMed": "ok",
     "quantum:Crossref": "ok",
-    "energy-thermo:arXiv": "ok",
+    "energy-thermo:arXiv": "error: HTTP Error 403: Forbidden",
     "energy-thermo:Europe PMC": "ok",
     "energy-thermo:PubMed": "ok",
     "energy-thermo:Crossref": "ok"
