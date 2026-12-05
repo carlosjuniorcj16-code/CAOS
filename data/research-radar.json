@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-02T04:32:35+00:00",
+  "updated_at": "2026-12-05T01:49:41+00:00",
   "window_days": 45,
   "sources": [
     "arXiv",
@@ -11,104 +11,95 @@
   "items": [
     {
       "area": "Inteligência artificial",
-      "title": "Heterogeneous graph-driven deep reinforcement learning for human-centric job scheduling in Industry 5.0",
-      "published": "2026-12-02",
-      "authors": [
-        "Monire Norouzi",
-        "Alireza Souri"
-      ],
-      "url": "https://doi.org/10.1108/ijicc-07-2026-0740",
+      "title": "The Impact Of Artificial Intelligence On The Human Brain And Human Life",
+      "published": "2026-12-05",
+      "authors": [],
+      "url": "https://doi.org/10.64643/ijirt211676",
       "source": "Crossref",
-      "doi": "10.1108/ijicc-07-2026-0740",
-      "venue": "International Journal of Intelligent Computing and Cybernetics"
+      "doi": "10.64643/ijirt211676",
+      "venue": "International Journal of Innovative Research in Technology"
     },
     {
       "area": "Linguagem e comunicação",
-      "title": "Social Information Processing in Web-Based Therapeutic Communication via SiJaga-Jiwa to Support Medication Adherence in Mental Disorders",
-      "published": "2026-12-02",
+      "title": "A STYLISTIC ANALYSIS OF FIGURATIVE LANGUAGE IN THE SONGS OF KANGEN BAND ANTHOLOGY",
+      "published": "2026-12-05",
       "authors": [
-        "Wahyu Tirtoaji",
-        "Sri Wahyuningsih"
+        "Syamsi Edi"
       ],
-      "url": "https://doi.org/10.61436/bsscd/v5i4.pp735-755",
+      "url": "https://doi.org/10.51878/language.v7i1.17247",
       "source": "Crossref",
-      "doi": "10.61436/bsscd/v5i4.pp735-755",
-      "venue": "Bulletin of Social Studies and Community Development"
+      "doi": "10.51878/language.v7i1.17247",
+      "venue": "LANGUAGE : Jurnal Inovasi Pendidikan Bahasa dan Sastra"
     },
     {
       "area": "Robótica e sistemas autônomos",
-      "title": "Regulating Unmanned Aircraft Systems for Airport Emergency Response: A Comparative Study of Indonesia and Malaysia",
-      "published": "2026-12-02",
-      "authors": [
-        "Ahmad Haqqi Annazali",
-        "Wardani Rizkianti",
-        "Diani Sadiawati"
-      ],
-      "url": "https://doi.org/10.25139/lex.v10i4.12914",
+      "title": "デジタル技術で拓くグリーンマニュファクチャリング",
+      "published": "2026-12-05",
+      "authors": [],
+      "url": "https://doi.org/10.2493/jjspe.92.890",
       "source": "Crossref",
-      "doi": "10.25139/lex.v10i4.12914",
-      "venue": "Lex Journal : Kajian Hukum dan Keadilan"
+      "doi": "10.2493/jjspe.92.890",
+      "venue": "Journal of the Japan Society for Precision Engineering"
     },
     {
       "area": "Biociências e saúde",
-      "title": "Network-informed and explainable survival modelling for high-dimensional genomics data with application to breast cancer",
-      "published": "2026-12-02",
+      "title": "Smart facultative anaerobic bacteria in solid cancers: from immunotherapy to clinical applications",
+      "published": "2026-12-05",
       "authors": [
-        "Daniel Ouso",
-        "Annabelle Nwaokorie",
-        "Luca Costabello"
+        "Zhe Li",
+        "Nana Li",
+        "Jingyi Liu",
+        "Liming Wang",
+        "Yuanxin Tang"
       ],
-      "url": "https://doi.org/10.1186/s44398-026-00040-x",
+      "url": "https://doi.org/10.1007/s10565-026-10370-1",
       "source": "Crossref",
-      "doi": "10.1186/s44398-026-00040-x",
-      "venue": "BMC Artificial Intelligence"
+      "doi": "10.1007/s10565-026-10370-1",
+      "venue": "Cell Biology and Toxicology"
     },
     {
       "area": "Terra, clima e espaço",
-      "title": "Exploration and Preliminary Characterisation of Soil Fungi Isolates via the Tenebrio molitor Insect-Baiting Method in Agricultural Soils of North Sumatra",
-      "published": "2026-12-02",
+      "title": "Ikkilamchi xom rezina asosidagi elastik polimer-adgeziv tarkibini xarrington umumlashgan maqbullik funksiyasi yordamida optimallashtirish",
+      "published": "2026-12-05",
       "authors": [
-        "Arie Hapsani Hasan Basri",
-        "Lisnawita",
-        "Taufiq Bin Nur",
-        "Irda Safni"
+        "G.T. Jumayeva"
       ],
-      "url": "https://doi.org/10.47836/pjtas.49.6.03",
+      "url": "https://doi.org/10.65322/j.srd.06202026.49",
       "source": "Crossref",
-      "doi": "10.47836/pjtas.49.6.03",
-      "venue": "Pertanika Journal of Tropical Agricultural Science"
+      "doi": "10.65322/j.srd.06202026.49",
+      "venue": "Science Research and Development"
     }
   ],
   "source_health": {
-    "ai:arXiv": "error: HTTP Error 403: Forbidden",
+    "ai:arXiv": "ok",
     "ai:Europe PMC": "ok",
     "ai:PubMed": "ok",
     "ai:Crossref": "ok",
-    "language:arXiv": "error: HTTP Error 403: Forbidden",
+    "language:arXiv": "ok",
     "language:Europe PMC": "ok",
     "language:PubMed": "ok",
     "language:Crossref": "ok",
-    "robotics:arXiv": "error: HTTP Error 403: Forbidden",
+    "robotics:arXiv": "ok",
     "robotics:Europe PMC": "ok",
     "robotics:PubMed": "ok",
     "robotics:Crossref": "ok",
-    "biosciences:arXiv": "error: HTTP Error 403: Forbidden",
+    "biosciences:arXiv": "ok",
     "biosciences:Europe PMC": "ok",
     "biosciences:PubMed": "ok",
     "biosciences:Crossref": "ok",
-    "earth-space:arXiv": "error: HTTP Error 403: Forbidden",
+    "earth-space:arXiv": "ok",
     "earth-space:Europe PMC": "ok",
     "earth-space:PubMed": "ok",
     "earth-space:Crossref": "ok",
-    "datacenters:arXiv": "error: HTTP Error 403: Forbidden",
+    "datacenters:arXiv": "ok",
     "datacenters:Europe PMC": "ok",
     "datacenters:PubMed": "ok",
     "datacenters:Crossref": "ok",
-    "quantum:arXiv": "error: HTTP Error 403: Forbidden",
+    "quantum:arXiv": "ok",
     "quantum:Europe PMC": "ok",
     "quantum:PubMed": "ok",
     "quantum:Crossref": "ok",
-    "energy-thermo:arXiv": "error: HTTP Error 403: Forbidden",
+    "energy-thermo:arXiv": "ok",
     "energy-thermo:Europe PMC": "ok",
     "energy-thermo:PubMed": "ok",
     "energy-thermo:Crossref": "ok"
