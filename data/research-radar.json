@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-05T01:49:41+00:00",
+  "updated_at": "2026-12-05T16:24:50+00:00",
   "window_days": 45,
   "sources": [
     "arXiv",
@@ -11,63 +11,83 @@
   "items": [
     {
       "area": "Inteligência artificial",
-      "title": "The Impact Of Artificial Intelligence On The Human Brain And Human Life",
+      "title": "Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analyser for the Leukocyte Module.",
       "published": "2026-12-05",
-      "authors": [],
-      "url": "https://doi.org/10.64643/ijirt211676",
-      "source": "Crossref",
-      "doi": "10.64643/ijirt211676",
-      "venue": "International Journal of Innovative Research in Technology"
+      "authors": [
+        "Luo G",
+        "Wang G",
+        "Zheng L",
+        "Zhang Q",
+        "Cheng R",
+        "Kang L"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140331/",
+      "source": "PubMed",
+      "doi": "10.1111/ijlh.70298",
+      "venue": "International journal of laboratory hematology"
     },
     {
       "area": "Linguagem e comunicação",
-      "title": "A STYLISTIC ANALYSIS OF FIGURATIVE LANGUAGE IN THE SONGS OF KANGEN BAND ANTHOLOGY",
+      "title": "Mechanistic and translational insights into exosomal microRNAs in autoimmune disease modulation.",
       "published": "2026-12-05",
       "authors": [
-        "Syamsi Edi"
+        "Sahu A",
+        "Dwivedi SD",
+        "Yadav S",
+        "Singh MR",
+        "Singh D"
       ],
-      "url": "https://doi.org/10.51878/language.v7i1.17247",
-      "source": "Crossref",
-      "doi": "10.51878/language.v7i1.17247",
-      "venue": "LANGUAGE : Jurnal Inovasi Pendidikan Bahasa dan Sastra"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140029/",
+      "source": "PubMed",
+      "doi": "10.1007/s12026-026-09893-w",
+      "venue": "Immunologic research"
     },
     {
       "area": "Robótica e sistemas autônomos",
-      "title": "デジタル技術で拓くグリーンマニュファクチャリング",
+      "title": "Remote sensing applications for indirect assessment of earthworm habitats and distribution",
       "published": "2026-12-05",
-      "authors": [],
-      "url": "https://doi.org/10.2493/jjspe.92.890",
+      "authors": [
+        "Nishalika Singh",
+        "Bhumika Sharma",
+        "Cherry Agarwal",
+        "Khushi Singh",
+        "Shefali Gulliya"
+      ],
+      "url": "https://doi.org/10.1007/s10669-026-10173-z",
       "source": "Crossref",
-      "doi": "10.2493/jjspe.92.890",
-      "venue": "Journal of the Japan Society for Precision Engineering"
+      "doi": "10.1007/s10669-026-10173-z",
+      "venue": "Environment Systems and Decisions"
     },
     {
       "area": "Biociências e saúde",
-      "title": "Smart facultative anaerobic bacteria in solid cancers: from immunotherapy to clinical applications",
+      "title": "High-Sensitivity Sensor Identifies Anticancer Drugs as Off-Target Activators of Serotonin Receptor 1A.",
       "published": "2026-12-05",
       "authors": [
-        "Zhe Li",
-        "Nana Li",
-        "Jingyi Liu",
-        "Liming Wang",
-        "Yuanxin Tang"
+        "Marquez-Gomez PL",
+        "Patel A",
+        "Damiano SR",
+        "Zheng C",
+        "Peralta-Yahya P"
       ],
-      "url": "https://doi.org/10.1007/s10565-026-10370-1",
-      "source": "Crossref",
-      "doi": "10.1007/s10565-026-10370-1",
-      "venue": "Cell Biology and Toxicology"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140243/",
+      "source": "PubMed",
+      "doi": "10.1021/acssynbio.6c00660",
+      "venue": "ACS synthetic biology"
     },
     {
       "area": "Terra, clima e espaço",
-      "title": "Ikkilamchi xom rezina asosidagi elastik polimer-adgeziv tarkibini xarrington umumlashgan maqbullik funksiyasi yordamida optimallashtirish",
+      "title": "Measuring Climate Change Perception in Rural Communities of the Eastern Amazon.",
       "published": "2026-12-05",
       "authors": [
-        "G.T. Jumayeva"
+        "Hamid SS",
+        "Matlaba VJ",
+        "Dos Santos JF",
+        "Moia GCM"
       ],
-      "url": "https://doi.org/10.65322/j.srd.06202026.49",
-      "source": "Crossref",
-      "doi": "10.65322/j.srd.06202026.49",
-      "venue": "Science Research and Development"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139916/",
+      "source": "PubMed",
+      "doi": "10.1007/s00267-026-02646-3",
+      "venue": "Environmental management"
     }
   ],
   "source_health": {
