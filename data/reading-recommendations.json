@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T01:49:41+00:00",
+  "updated_at": "2026-12-05T16:24:50+00:00",
   "window_days": 45,
   "method": "Recent bibliographic metadata from primary or scholarly index APIs; newest-first within each subject; no quality or popularity ranking.",
   "sources": [
@@ -16,6 +16,74 @@
       "items": [
         {
           "area": "Inteligência artificial",
+          "title": "Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analyser for the Leukocyte Module.",
+          "published": "2026-12-05",
+          "authors": [
+            "Luo G",
+            "Wang G",
+            "Zheng L",
+            "Zhang Q",
+            "Cheng R",
+            "Kang L"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140331/",
+          "source": "PubMed",
+          "doi": "10.1111/ijlh.70298",
+          "venue": "International journal of laboratory hematology"
+        },
+        {
+          "area": "Inteligência artificial",
+          "title": "Machine Learning-Assisted Cross-Generational Discrimination of Tetracyclines Using a Dual-Channel AuNPs-Cu2+ Sensing Platform.",
+          "published": "2026-12-05",
+          "authors": [
+            "Chen X",
+            "Zhuo Y",
+            "Liu F",
+            "Shi K",
+            "Han F",
+            "Zheng F"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140239/",
+          "source": "PubMed",
+          "doi": "10.1021/acs.analchem.6c05008",
+          "venue": "Analytical chemistry"
+        },
+        {
+          "area": "Inteligência artificial",
+          "title": "Ultra-Sensitive Electrochemiluminescent Detection of miRNA-423 for Early Screening of Uranium-Induced Nephrotoxicity.",
+          "published": "2026-12-05",
+          "authors": [
+            "Zhao W",
+            "Zhao J",
+            "Xue Y",
+            "Liu S",
+            "Liu X",
+            "Wang Z"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140236/",
+          "source": "PubMed",
+          "doi": "10.1021/acs.analchem.6c07084",
+          "venue": "Analytical chemistry"
+        },
+        {
+          "area": "Inteligência artificial",
+          "title": "Atomic Mechanism of Graphene Growth on Lattice-Mismatched Ru(0001) Surface.",
+          "published": "2026-12-05",
+          "authors": [
+            "Zhao Y",
+            "Qian C",
+            "Li P",
+            "An H",
+            "Mao X",
+            "Ding L"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140235/",
+          "source": "PubMed",
+          "doi": "10.1021/acsnano.6c16771",
+          "venue": "ACS nano"
+        },
+        {
+          "area": "Inteligência artificial",
           "title": "The Impact Of Artificial Intelligence On The Human Brain And Human Life",
           "published": "2026-12-05",
           "authors": [],
@@ -23,62 +91,6 @@
           "source": "Crossref",
           "doi": "10.64643/ijirt211676",
           "venue": "International Journal of Innovative Research in Technology"
-        },
-        {
-          "area": "Inteligência artificial",
-          "title": "AI-Enabled Sports Intelligence: An Integrated IoT And Machine-Learning Framework For Real-Time Athlete Performance Monitoring",
-          "published": "2026-12-05",
-          "authors": [],
-          "url": "https://doi.org/10.64643/ijirt211715",
-          "source": "Crossref",
-          "doi": "10.64643/ijirt211715",
-          "venue": "International Journal of Innovative Research in Technology"
-        },
-        {
-          "area": "Inteligência artificial",
-          "title": "&lt;b&gt;Strengthening Learning Administration in Resource-Constrained &lt;i&gt;Pesantren&lt;/i&gt;: an Urban Muslim Community Case Study in Selangor, Malaysia&lt;/b&gt;",
-          "published": "2026-12-05",
-          "authors": [
-            "Syafiqa Nur Hidayah",
-            "Muhammad Nur Hasan",
-            "Ahmad Aziz Masyhadi",
-            "Muhammad Khoirul Umam",
-            "Uhlusul Qomariyah"
-          ],
-          "url": "https://doi.org/10.58518/madinah.v13i2.5671",
-          "source": "Crossref",
-          "doi": "10.58518/madinah.v13i2.5671",
-          "venue": "Madinah: Jurnal Studi Islam"
-        },
-        {
-          "area": "Inteligência artificial",
-          "title": "Short-term quality-of-life outcomes and learning curve analysis of laser haemorrhoidoplasty in an Asian tertiary institution",
-          "published": "2026-12-05",
-          "authors": [
-            "Kai Siang Chan",
-            "Mallawa Arachchige Gayan Ranjan Mallawa Arachchi",
-            "Yao Zong Lee",
-            "Shen Leong Oh",
-            "Surendra Kumar Mantoo"
-          ],
-          "url": "https://doi.org/10.4292/wjgpt.126639",
-          "source": "Crossref",
-          "doi": "10.4292/wjgpt.126639",
-          "venue": "World Journal of Gastrointestinal Pharmacology and Therapeutics"
-        },
-        {
-          "area": "Inteligência artificial",
-          "title": "Analisis Pengelolaan Wakaf Masjid Thoriqul Jinan dalam Perspektif Ekonomi Islam: Studi Kasus di Kelurahan Dalan Lidang, Kecamatan Panyabungan, Kabupaten Mandailing Natal",
-          "published": "2026-12-05",
-          "authors": [
-            "Mhd Yahya",
-            "Anjali Marwiyah Siregar",
-            "Yenni Samri Juliati Nasution"
-          ],
-          "url": "https://doi.org/10.58764/j.im.2026.7.276",
-          "source": "Crossref",
-          "doi": "10.58764/j.im.2026.7.276",
-          "venue": "AL-IMAM: Journal on Islamic Studies, Civilization and Learning Societies"
         }
       ]
     },
@@ -88,70 +100,75 @@
       "items": [
         {
           "area": "Linguagem e comunicação",
-          "title": "A STYLISTIC ANALYSIS OF FIGURATIVE LANGUAGE IN THE SONGS OF KANGEN BAND ANTHOLOGY",
+          "title": "Mechanistic and translational insights into exosomal microRNAs in autoimmune disease modulation.",
           "published": "2026-12-05",
           "authors": [
-            "Syamsi Edi"
+            "Sahu A",
+            "Dwivedi SD",
+            "Yadav S",
+            "Singh MR",
+            "Singh D"
           ],
-          "url": "https://doi.org/10.51878/language.v7i1.17247",
-          "source": "Crossref",
-          "doi": "10.51878/language.v7i1.17247",
-          "venue": "LANGUAGE : Jurnal Inovasi Pendidikan Bahasa dan Sastra"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140029/",
+          "source": "PubMed",
+          "doi": "10.1007/s12026-026-09893-w",
+          "venue": "Immunologic research"
         },
         {
           "area": "Linguagem e comunicação",
-          "title": "Domain-Shift-Robust Violence Detection in Surveillance Video via Vision-Language Models",
+          "title": "OncoClaim: an Expert-Informed LLM-based Clinical Decision Support System for Chemotherapeutic Agent Coverage Decisions.",
           "published": "2026-12-05",
           "authors": [
-            "Kiryu ARAI",
-            "Kazuya UEKI"
+            "Lee S",
+            "Kang M",
+            "Seo J",
+            "Song H",
+            "Park N",
+            "Jung K"
           ],
-          "url": "https://doi.org/10.2493/jjspe.92.915",
-          "source": "Crossref",
-          "doi": "10.2493/jjspe.92.915",
-          "venue": "Journal of the Japan Society for Precision Engineering"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139994/",
+          "source": "PubMed",
+          "doi": "10.1007/s10916-026-02497-9",
+          "venue": "Journal of medical systems"
         },
         {
           "area": "Linguagem e comunicação",
-          "title": "Accuracy And Consistency Of Prompt Engineering Techniques: A Comparative Study Of Large Language Models Across Everyday Tasks",
+          "title": "The global dissemination and cross-cultural reception of Confucius and The Analects: a study based on YouTube videos and comments",
           "published": "2026-12-05",
-          "authors": [],
-          "url": "https://doi.org/10.64643/ijirt211669",
+          "authors": [
+            "Ruitian Guo"
+          ],
+          "url": "https://doi.org/10.1007/s40636-026-00391-0",
           "source": "Crossref",
-          "doi": "10.64643/ijirt211669",
-          "venue": "International Journal of Innovative Research in Technology"
+          "doi": "10.1007/s40636-026-00391-0",
+          "venue": "International Communication of Chinese Culture"
         },
         {
           "area": "Linguagem e comunicação",
-          "title": "Improving clinical trial recruitment using clinical narratives and large language models",
+          "title": "Green Synthesis and Characterization of Metallic Nanoparticles using Moringa Oleifera Medicinal Plant Extracts",
           "published": "2026-12-05",
           "authors": [
-            "Ziyi Chen",
-            "Mengxian Lyu",
-            "Cheng Peng",
-            "Aman Pathak",
-            "Mengyuan Zhang",
-            "Chuqin Li"
+            "Ms. Varsha G. Gunjawale, Ms. Rohini V. Jadhav",
+            "Dr. Dipak Ravindra Pawar"
           ],
-          "url": "https://doi.org/10.1038/s43856-026-01997-6",
+          "url": "https://doi.org/10.48175/ijarsct-41387",
           "source": "Crossref",
-          "doi": "10.1038/s43856-026-01997-6",
-          "venue": "Communications Medicine"
+          "doi": "10.48175/ijarsct-41387",
+          "venue": "International Journal of Advanced Research in Science Communication and Technology"
         },
         {
           "area": "Linguagem e comunicação",
-          "title": "Expressive Speech Acts and Human Rights Values in the NGODE Podcast “The Plight of Javanese Language Teachers in Schools”: Implications for Character Education",
+          "title": "Conventional Implicature in Arabic Digital Humor Memes on Instagram @arabmemestrolling",
           "published": "2026-12-05",
           "authors": [
-            "Intan S. Mulyadi",
-            "Nurizzati",
-            "Dewi Syafrina",
-            "Amri"
+            "Zikru Izzuddin",
+            "Abdul Basid",
+            "Ma'rifatul Munjiah"
           ],
-          "url": "https://doi.org/10.58578/mikailalsys.v4i3.12907",
+          "url": "https://doi.org/10.37680/aphorisme.v7i2.11129",
           "source": "Crossref",
-          "doi": "10.58578/mikailalsys.v4i3.12907",
-          "venue": "Journal of Multidisciplinary Science: MIKAILALSYS"
+          "doi": "10.37680/aphorisme.v7i2.11129",
+          "venue": "Aphorisme: Journal of Arabic Language, Literature, and Education"
         }
       ]
     },
@@ -159,6 +176,51 @@
       "id": "robotics",
       "name": "Robótica e sistemas autônomos",
       "items": [
+        {
+          "area": "Robótica e sistemas autônomos",
+          "title": "Remote sensing applications for indirect assessment of earthworm habitats and distribution",
+          "published": "2026-12-05",
+          "authors": [
+            "Nishalika Singh",
+            "Bhumika Sharma",
+            "Cherry Agarwal",
+            "Khushi Singh",
+            "Shefali Gulliya"
+          ],
+          "url": "https://doi.org/10.1007/s10669-026-10173-z",
+          "source": "Crossref",
+          "doi": "10.1007/s10669-026-10173-z",
+          "venue": "Environment Systems and Decisions"
+        },
+        {
+          "area": "Robótica e sistemas autônomos",
+          "title": "Perceptions of social robots among public library patrons in a field deployment",
+          "published": "2026-12-05",
+          "authors": [
+            "Nicholas Tessitore",
+            "John Ryan",
+            "Eagan Olson",
+            "R. A. Caldwell"
+          ],
+          "url": "https://doi.org/10.1007/s44430-026-00052-2",
+          "source": "Crossref",
+          "doi": "10.1007/s44430-026-00052-2",
+          "venue": "Discover Robotics"
+        },
+        {
+          "area": "Robótica e sistemas autônomos",
+          "title": "Comparison of removal torque loss in three-unit titanium-base–supported zirconia fixed dental prostheses with engaging and non-engaging configurations across three implant systems: a laboratory fatigue study",
+          "published": "2026-12-05",
+          "authors": [
+            "Ali Ihsan Cetin",
+            "Ikbal Leblebicioglu Kurtulus",
+            "Ozden Melis Durmaz Yilmaz"
+          ],
+          "url": "https://doi.org/10.1186/s12903-026-10496-y",
+          "source": "Crossref",
+          "doi": "10.1186/s12903-026-10496-y",
+          "venue": "BMC Oral Health"
+        },
         {
           "area": "Robótica e sistemas autônomos",
           "title": "デジタル技術で拓くグリーンマニュファクチャリング",
@@ -171,56 +233,18 @@
         },
         {
           "area": "Robótica e sistemas autônomos",
-          "title": "Human-Centered Artificial Intelligence: Building Ethical, Explainable and Trustworthy AI Systems",
-          "published": "2026-12-05",
-          "authors": [],
-          "url": "https://doi.org/10.64643/ijirt211641",
-          "source": "Crossref",
-          "doi": "10.64643/ijirt211641",
-          "venue": "International Journal of Innovative Research in Technology"
-        },
-        {
-          "area": "Robótica e sistemas autônomos",
-          "title": "Legal Accountability for Artificial Intelligence in Armed Conflict: Regulatory Gaps and the Challenges of Autonomous Weapon Systems under International Law",
+          "title": "MGP2-YOLO: an efficient tomato leaf disease detection model for smart agricultural systems",
           "published": "2026-12-05",
           "authors": [
-            "Yuvanda Hardyan Saputra",
-            "Yevhen Leheza",
-            "Tetiana Chekhovych",
-            "Maryna Chernysh"
+            "Xianyi Chen",
+            "Guocheng Zhang",
+            "Junfeng Wang",
+            "Yande Liu"
           ],
-          "url": "https://doi.org/10.63142/ilr.v1i2.562",
+          "url": "https://doi.org/10.1007/s11760-026-05907-0",
           "source": "Crossref",
-          "doi": "10.63142/ilr.v1i2.562",
-          "venue": "Integrative Law Review"
-        },
-        {
-          "area": "Robótica e sistemas autônomos",
-          "title": "&lt;i&gt;Renealmia&lt;/i&gt; &lt;i&gt;thyrsoidea&lt;/i&gt; essential oil extraction optimization bymicrowave-assisted hydrodistillation and antifungalevaluation in nanoemulsified systems",
-          "published": "2026-12-05",
-          "authors": [
-            "Paula Andrea Charry Sánchez",
-            "José Leonardo Cano Botero",
-            "Daniel Sánchez Guzmán",
-            "Juan Carlos Martínez Espinosa",
-            "Juan Luis Pichardo Molina"
-          ],
-          "url": "https://doi.org/10.11144/javeriana.sc31.rteo",
-          "source": "Crossref",
-          "doi": "10.11144/javeriana.sc31.rteo",
-          "venue": "Universitas Scientiarum"
-        },
-        {
-          "area": "Robótica e sistemas autônomos",
-          "title": "What is the difference between an editor-in-chief and an editor?",
-          "published": "2026-12-05",
-          "authors": [
-            "Peggy Chinn"
-          ],
-          "url": "https://doi.org/10.67130/wges.2026.023",
-          "source": "Crossref",
-          "doi": "10.67130/wges.2026.023",
-          "venue": "The Working Guide to Editorial Systems"
+          "doi": "10.1007/s11760-026-05907-0",
+          "venue": "Signal, Image and Video Processing"
         }
       ]
     },
@@ -230,81 +254,84 @@
       "items": [
         {
           "area": "Biociências e saúde",
-          "title": "Smart facultative anaerobic bacteria in solid cancers: from immunotherapy to clinical applications",
+          "title": "High-Sensitivity Sensor Identifies Anticancer Drugs as Off-Target Activators of Serotonin Receptor 1A.",
           "published": "2026-12-05",
           "authors": [
-            "Zhe Li",
-            "Nana Li",
-            "Jingyi Liu",
-            "Liming Wang",
-            "Yuanxin Tang"
+            "Marquez-Gomez PL",
+            "Patel A",
+            "Damiano SR",
+            "Zheng C",
+            "Peralta-Yahya P"
           ],
-          "url": "https://doi.org/10.1007/s10565-026-10370-1",
-          "source": "Crossref",
-          "doi": "10.1007/s10565-026-10370-1",
-          "venue": "Cell Biology and Toxicology"
-        },
-        {
-          "area": "Biociências e saúde",
-          "title": "Fostering students’ critical thinking through the ProFliC (PBL-Flipped-Collaborative) model in biology classrooms",
-          "published": "2026-12-05",
-          "authors": [
-            "Indah Panca Pujiastuti",
-            "Muhammad Mifta Fausan",
-            "Putri Fitriani",
-            "Resky Resky",
-            "Sahrul Sahrul"
-          ],
-          "url": "https://doi.org/10.30862/jri.v6i3.186",
-          "source": "Crossref",
-          "doi": "10.30862/jri.v6i3.186",
-          "venue": "Journal of Research in Instructional"
-        },
-        {
-          "area": "Biociências e saúde",
-          "title": "Retrospective reconstruction of intracranial electroencephalographic seizure transitions with a composite network index",
-          "published": "2026-12-05",
-          "authors": [
-            "Arturo Salazar Chon"
-          ],
-          "url": "https://doi.org/10.56280/1779848003",
-          "source": "Crossref",
-          "doi": "10.56280/1779848003",
-          "venue": "Journal of Multiscale Neuroscience"
-        },
-        {
-          "area": "Biociências e saúde",
-          "title": "The relationship between serum citrulline as a marker of intestinal mucositis and beta-D-glucan in AML patients without documented IFD undergoing remission induction chemotherapy and fluconazole prophylaxis: a secondary analysis of a randomized trial.",
-          "published": "2026-12-04",
-          "authors": [
-            "Reijnders BPH",
-            "Molendijk EBD",
-            "de Kort EA",
-            "Brüggemann RJ",
-            "van Dorp S",
-            "Maertens J"
-          ],
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43138419/",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140243/",
           "source": "PubMed",
-          "doi": "10.1128/jcm.01143-26",
-          "venue": "Journal of clinical microbiology"
+          "doi": "10.1021/acssynbio.6c00660",
+          "venue": "ACS synthetic biology"
         },
         {
           "area": "Biociências e saúde",
-          "title": "The hidden biology of wellbeing: A multi-omics analysis across genomic, epigenomic, and transcriptomic layers.",
-          "published": "2026-12-04",
+          "title": "SARIFA in colorectal cancer: a simple H&E marker of distinct biology at the invasive front.",
+          "published": "2026-12-05",
           "authors": [
-            "Azcona-Granada N",
-            "Geijsen AJMR",
-            "van Dongen J",
-            "Pool R",
-            "Huider F",
-            "Badia-I-Mompel P"
+            "Alshibani S",
+            "Owen DR",
+            "Farnell D",
+            "Pai RK",
+            "Schaeffer DF"
           ],
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43138389/",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139942/",
           "source": "PubMed",
-          "doi": "10.1371/journal.pgen.1012383",
-          "venue": "PLoS genetics"
+          "doi": "10.1007/s00428-026-04810-w",
+          "venue": "Virchows Archiv : an international journal of pathology"
+        },
+        {
+          "area": "Biociências e saúde",
+          "title": "Desmoplasia and high-grade morphology reflect distinct patterns of aggressive tumor biology in medullary thyroid carcinoma.",
+          "published": "2026-12-05",
+          "authors": [
+            "Theurer S",
+            "Dralle H",
+            "Pretzell I",
+            "Bednaric E",
+            "Brandenburg T",
+            "Machlah YM"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139941/",
+          "source": "PubMed",
+          "doi": "10.1007/s00428-026-04809-3",
+          "venue": "Virchows Archiv : an international journal of pathology"
+        },
+        {
+          "area": "Biociências e saúde",
+          "title": "Non-infectious sarcoid-like inflammatory granulomatous conditions (NSIGC) with Immune checkpoint inhibitors for cancer: results from International ICARUS consortium.",
+          "published": "2026-12-05",
+          "authors": [
+            "Aijaz A",
+            "Bibi A",
+            "Vardi I",
+            "Fayaz F",
+            "Zaman U",
+            "Ashraf A"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139848/",
+          "source": "PubMed",
+          "doi": "10.1038/s41416-026-03655-z",
+          "venue": "British journal of cancer"
+        },
+        {
+          "area": "Biociências e saúde",
+          "title": "Clinical Evaluation of Intra-articular Administration of Mesenchymal Stem Cells Versus Methylprednisolone for Management of Canine Osteoarthritis",
+          "published": "2026-12-05",
+          "authors": [
+            "Sonia Sanam",
+            "Vani Gaddam",
+            "R. V. Suresh Kumar",
+            "A. V. N. Siva Kumar"
+          ],
+          "url": "https://doi.org/10.9734/jabb/2026/v29i124772",
+          "source": "Crossref",
+          "doi": "10.9734/jabb/2026/v29i124772",
+          "venue": "Journal of Advances in Biology &amp; Biotechnology"
         }
       ]
     },
@@ -314,70 +341,76 @@
       "items": [
         {
           "area": "Terra, clima e espaço",
-          "title": "Ikkilamchi xom rezina asosidagi elastik polimer-adgeziv tarkibini xarrington umumlashgan maqbullik funksiyasi yordamida optimallashtirish",
+          "title": "Measuring Climate Change Perception in Rural Communities of the Eastern Amazon.",
           "published": "2026-12-05",
           "authors": [
-            "G.T. Jumayeva"
+            "Hamid SS",
+            "Matlaba VJ",
+            "Dos Santos JF",
+            "Moia GCM"
           ],
-          "url": "https://doi.org/10.65322/j.srd.06202026.49",
-          "source": "Crossref",
-          "doi": "10.65322/j.srd.06202026.49",
-          "venue": "Science Research and Development"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139916/",
+          "source": "PubMed",
+          "doi": "10.1007/s00267-026-02646-3",
+          "venue": "Environmental management"
         },
         {
           "area": "Terra, clima e espaço",
-          "title": "Egiluvchan silindrik detallarning yuzasini plastik deformatsiyalash jarayonida texnologik rejimlarning sifat koʻrsatkichlariga taʼsirini tadqiq etish",
+          "title": "Functional extinction debt in long-lived plants.",
           "published": "2026-12-05",
           "authors": [
-            "B.M. Nishanov",
-            "N.Y. Egamberdiyev"
+            "Cordero S",
+            "Jordano P"
           ],
-          "url": "https://doi.org/10.65322/j.srd.06202026.71",
-          "source": "Crossref",
-          "doi": "10.65322/j.srd.06202026.71",
-          "venue": "Science Research and Development"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139716/",
+          "source": "PubMed",
+          "doi": "10.1016/j.tree.2026.11.008",
+          "venue": "Trends in ecology & evolution"
         },
         {
           "area": "Terra, clima e espaço",
-          "title": "Code-Mixing in Digital Da’wah: Linguistic Patterns, Communicative Functions, and Accommodation Strategies on TikTok",
+          "title": "RECENT ADVANCES IN ANALYTICAL METHOD DEVELOPMENT AND VALIDATION IN PHARMACEUTICAL ANALYSIS",
           "published": "2026-12-05",
           "authors": [
-            "Nadiyatul Haq",
-            "Muhammad Jamaluddin Aldy"
+            "Poonam Shantaram Shelake",
+            "Pratiksha Sanjay Jadhav",
+            "Sanjana Shrikrishna Khope",
+            "Mantasha Naushad Khan",
+            "Sanjana Jaywant Jadhav",
+            "Rohit Ramdas Khairnar"
           ],
-          "url": "https://doi.org/10.58578/mikailalsys.v4i3.12909",
+          "url": "https://doi.org/10.30574/ijsra.2026.21.3.2086",
           "source": "Crossref",
-          "doi": "10.58578/mikailalsys.v4i3.12909",
-          "venue": "Journal of Multidisciplinary Science: MIKAILALSYS"
+          "doi": "10.30574/ijsra.2026.21.3.2086",
+          "venue": "International Journal of Science and Research Archive"
         },
         {
           "area": "Terra, clima e espaço",
-          "title": "Transport tasvirlarida chiziqli va percentilga asoslangan kontrastni kengaytirish usullarining qiyosiy tahlili",
+          "title": "Women-Led Corruption Networks in The Sex Industry and Environmental Vulnerability: A Political Ecology Study in the Disaster-Prone Region of Tegal-Brebes",
           "published": "2026-12-05",
           "authors": [
-            "N.M. Qurbonov",
-            "M.T. Toʻxtasinov",
-            "X.M. Musojonov",
-            "O.M. Zoidova"
+            "Walim Walim",
+            "Ahmad Faizal Azhar"
           ],
-          "url": "https://doi.org/10.65322/j.srd.06202026.33",
+          "url": "https://doi.org/10.58451/ijebss.v3i8.317",
           "source": "Crossref",
-          "doi": "10.65322/j.srd.06202026.33",
-          "venue": "Science Research and Development"
+          "doi": "10.58451/ijebss.v3i8.317",
+          "venue": "International Journal of Engineering Business and Social Science"
         },
         {
           "area": "Terra, clima e espaço",
-          "title": "Implementation of the Ethnoscience Integrated Problem Based Learning Model to Improve Students' Critical Thinking Skills in Salt Hydrolysis Material for Class XI of SMAN 19 Pekanbaru",
+          "title": "Numerical and Experimental Study of a Ducted Propeller with Stator Actuated Oscillating Trailing Edge Flaps Behind a SUBOFF Model",
           "published": "2026-12-05",
           "authors": [
-            "Hanna Natalia Destaria Sinaga",
-            "Abdullah",
-            "Sri Haryati"
+            "Hongbo Huang",
+            "Wanghao Tang",
+            "Xiangnan Gu",
+            "Xiuchang Huang"
           ],
-          "url": "https://doi.org/10.58578/mikailalsys.v4i3.12908",
+          "url": "https://doi.org/10.1007/s11804-026-00934-2",
           "source": "Crossref",
-          "doi": "10.58578/mikailalsys.v4i3.12908",
-          "venue": "Journal of Multidisciplinary Science: MIKAILALSYS"
+          "doi": "10.1007/s11804-026-00934-2",
+          "venue": "Journal of Marine Science and Application"
         }
       ]
     },
@@ -397,62 +430,68 @@
         },
         {
           "area": "Data centers e infraestrutura computacional",
-          "title": "Methodological Tutorial Series for Epidemiological Studies: Beyond the Hazard Ratio: Causal Inference From Time-to-event Data With Dependent Censoring, Confounding, and Competing Risks",
+          "title": "Mt. Etna Earthquake Environmental Effects dataset from 1865 to 2018: application of the ESI-07 scale in a volcano-tectonic environment",
           "published": "2026-12-05",
           "authors": [
-            "Takuya Kawahara",
-            "Sho Komukai",
-            "Kosuke Inoue",
-            "Tomohiro Shinozaki"
+            "Giorgio Tringali",
+            "Marco Pizza",
+            "M. Francesca Ferrario",
+            "Franz A. Livio",
+            "Domenico Bella",
+            "Alessandro M. Michetti"
           ],
-          "url": "https://doi.org/10.2188/jea.je20250662",
+          "url": "https://doi.org/10.1038/s41597-026-08687-x",
           "source": "Crossref",
-          "doi": "10.2188/jea.je20250662",
-          "venue": "Journal of Epidemiology"
+          "doi": "10.1038/s41597-026-08687-x",
+          "venue": "Scientific Data"
         },
         {
           "area": "Data centers e infraestrutura computacional",
-          "title": "Big Data Analyses Using Health Care Records Can Reveal Epidemiologic Features of Kawasaki Disease in Japan: A Study Based on the National Database of Health Insurance Claims",
+          "title": "Anion‐Modulated Solvation Sheath Enables Non‐Flammable Electrolytes for Lithium Batteries With High Temperature‐Resistance",
           "published": "2026-12-05",
           "authors": [
-            "Shinobu Kobayashi",
-            "Maiko Suto",
-            "Yosikazu Nakamura",
-            "Hiroya Masuda",
-            "Koki Kosami",
-            "Masanari Kuwabara"
+            "Hangzhong Liu",
+            "Liqing Qiu",
+            "Gaigai Duan",
+            "Shaohua Jiang",
+            "Tianmiao Zhao",
+            "Haoqi Yang"
           ],
-          "url": "https://doi.org/10.2188/jea.je20250490",
+          "url": "https://doi.org/10.1002/adfm.80110",
           "source": "Crossref",
-          "doi": "10.2188/jea.je20250490",
-          "venue": "Journal of Epidemiology"
+          "doi": "10.1002/adfm.80110",
+          "venue": "Advanced Functional Materials"
         },
         {
           "area": "Data centers e infraestrutura computacional",
-          "title": "&lt;b&gt;PELINDUNGAN HUKUM DAN PEMULIHAN HAK KORBAN DALAM UNDANG-UNDANG PELINDUNGAN DATA PRIBADI: REFORMASI SUBSTANSI HUKUM DAN PEMBENTUKAN LEMBAGA PENGAWAS INDEPENDEN&lt;/b&gt;",
+          "title": "Short‐Term Clinical Outcomes of Nafamostat Mesilate Versus Regional Citrate Anticoagulation in <scp>CKRT</scp> Patients With Renal Failure and High Bleeding Risk",
           "published": "2026-12-05",
           "authors": [
-            "Ahmad Arifin Al-Mubarroq",
-            "Rania Tanisha",
-            "Zaidan Habibi Khalilullah"
+            "Han Yan",
+            "Jing Xu",
+            "Mengna Ruan",
+            "Cheng Xue",
+            "Chunlai Lu",
+            "Zhiguo Mao"
           ],
-          "url": "https://doi.org/10.33331/mhn.v56i2.1290",
+          "url": "https://doi.org/10.1111/hdi.70142",
           "source": "Crossref",
-          "doi": "10.33331/mhn.v56i2.1290",
-          "venue": "Majalah Hukum Nasional"
+          "doi": "10.1111/hdi.70142",
+          "venue": "Hemodialysis International"
         },
         {
           "area": "Data centers e infraestrutura computacional",
-          "title": "Item Performance and Internal Consistency of the KAP–SADARI Breast Self-Examination Questionnaire among Indonesian Women: A Pilot Validation Study",
+          "title": "Recovery of 1,565 giant virus metagenome-assembled genomes from polar ecosystems",
           "published": "2026-12-05",
           "authors": [
-            "Erlyn Tusara Putri Harjanti",
-            "Widyanti Soewoto"
+            "Jianyi Feng",
+            "Songze Chen",
+            "Shengwei Hou"
           ],
-          "url": "https://doi.org/10.37275/oaijmr.v6i6.1002",
+          "url": "https://doi.org/10.1038/s41597-026-08932-3",
           "source": "Crossref",
-          "doi": "10.37275/oaijmr.v6i6.1002",
-          "venue": "Open Access Indonesian Journal of Medical Reviews"
+          "doi": "10.1038/s41597-026-08932-3",
+          "venue": "Scientific Data"
         }
       ]
     },
@@ -474,6 +513,28 @@
         },
         {
           "area": "Computação e informação quânticas",
+          "title": "Post-quantum secure and leakage-resilient access control for IoT outsourcing: a lattice-based approach",
+          "published": "2026-12-05",
+          "authors": [
+            "Khaled Riad"
+          ],
+          "url": "https://doi.org/10.1038/s41598-026-82220-3",
+          "source": "Crossref",
+          "doi": "10.1038/s41598-026-82220-3",
+          "venue": "Scientific Reports"
+        },
+        {
+          "area": "Computação e informação quânticas",
+          "title": "Issue Information ‐ Editorial Board",
+          "published": "2026-12-05",
+          "authors": [],
+          "url": "https://doi.org/10.1002/hipo.70148",
+          "source": "Crossref",
+          "doi": "10.1002/hipo.70148",
+          "venue": "Hippocampus"
+        },
+        {
+          "area": "Computação e informação quânticas",
           "title": "Identification of Hidden Biosystem Parameters: Multi-Agent Self-Adaptation of a Single-Eye Digital Twin under Resource Scarcity",
           "published": "2026-12-05",
           "authors": [
@@ -486,39 +547,18 @@
         },
         {
           "area": "Computação e informação quânticas",
-          "title": "Communicative rationality, lifeworld and religion",
+          "title": "Improved Bi-point Rounding Algorithms and a Golden Barrier for \\( \\boldsymbol{k} \\) -Median",
           "published": "2026-12-05",
           "authors": [
-            "Raffaela Giovagnoli"
+            "Kishen N. Gowda",
+            "Thomas Pensyl",
+            "Aravind Srinivasan",
+            "Khoa Trinh"
           ],
-          "url": "https://doi.org/10.54521/ijita33-04-p01",
+          "url": "https://doi.org/10.1145/3817044",
           "source": "Crossref",
-          "doi": "10.54521/ijita33-04-p01",
-          "venue": "Information Theories and Applications"
-        },
-        {
-          "area": "Computação e informação quânticas",
-          "title": "Artificial Intelligence in Next-Generation Firewalls for Discriminating Cyber Attacks from Legitimate Service Traffic Surges",
-          "published": "2026-12-05",
-          "authors": [
-            "Samir Khanji"
-          ],
-          "url": "https://doi.org/10.54878/9bv6m266",
-          "source": "Crossref",
-          "doi": "10.54878/9bv6m266",
-          "venue": "International Journal of Information &amp; Digital Security"
-        },
-        {
-          "area": "Computação e informação quânticas",
-          "title": "Superposed Time: Toward a Quantum Metaphor for Analyzing Temporal Structures in Literary Narrative",
-          "published": "2026-12-05",
-          "authors": [
-            "Samar Al Dayyoub"
-          ],
-          "url": "https://doi.org/10.54878/8ny0tg08",
-          "source": "Crossref",
-          "doi": "10.54878/8ny0tg08",
-          "venue": "Emirati Journal of Digital Arts &amp; Media"
+          "doi": "10.1145/3817044",
+          "venue": "ACM Transactions on Probabilistic Machine Learning"
         }
       ]
     },
@@ -528,69 +568,84 @@
       "items": [
         {
           "area": "Energia, termodinâmica e sistemas complexos",
-          "title": "デジタル技術で拓くグリーンマニュファクチャリング",
-          "published": "2026-12-05",
-          "authors": [],
-          "url": "https://doi.org/10.2493/jjspe.92.890",
-          "source": "Crossref",
-          "doi": "10.2493/jjspe.92.890",
-          "venue": "Journal of the Japan Society for Precision Engineering"
-        },
-        {
-          "area": "Energia, termodinâmica e sistemas complexos",
-          "title": "Human-Centered Artificial Intelligence: Building Ethical, Explainable and Trustworthy AI Systems",
-          "published": "2026-12-05",
-          "authors": [],
-          "url": "https://doi.org/10.64643/ijirt211641",
-          "source": "Crossref",
-          "doi": "10.64643/ijirt211641",
-          "venue": "International Journal of Innovative Research in Technology"
-        },
-        {
-          "area": "Energia, termodinâmica e sistemas complexos",
-          "title": "Legal Accountability for Artificial Intelligence in Armed Conflict: Regulatory Gaps and the Challenges of Autonomous Weapon Systems under International Law",
+          "title": "Designing Precision Nanomedicine: Integrating Thermodynamics with Kinetics.",
           "published": "2026-12-05",
           "authors": [
-            "Yuvanda Hardyan Saputra",
-            "Yevhen Leheza",
-            "Tetiana Chekhovych",
-            "Maryna Chernysh"
+            "Xie Z",
+            "Deng Y",
+            "Yang Y",
+            "Ruiz-Pérez L",
+            "Tian X",
+            "Battaglia G"
           ],
-          "url": "https://doi.org/10.63142/ilr.v1i2.562",
-          "source": "Crossref",
-          "doi": "10.63142/ilr.v1i2.562",
-          "venue": "Integrative Law Review"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139795/",
+          "source": "PubMed",
+          "doi": "10.1021/acsnano.6c11741",
+          "venue": "ACS nano"
         },
         {
           "area": "Energia, termodinâmica e sistemas complexos",
-          "title": "&lt;i&gt;Renealmia&lt;/i&gt; &lt;i&gt;thyrsoidea&lt;/i&gt; essential oil extraction optimization bymicrowave-assisted hydrodistillation and antifungalevaluation in nanoemulsified systems",
+          "title": "Eutectic-Directed Valence-Discriminative Solvation Control Enables High-Performance N-Type Thermocells.",
           "published": "2026-12-05",
           "authors": [
-            "Paula Andrea Charry Sánchez",
-            "José Leonardo Cano Botero",
-            "Daniel Sánchez Guzmán",
-            "Juan Carlos Martínez Espinosa",
-            "Juan Luis Pichardo Molina"
+            "Zhang X",
+            "Lai J",
+            "Wang Y",
+            "Yu H",
+            "Yang T",
+            "Liu Z"
           ],
-          "url": "https://doi.org/10.11144/javeriana.sc31.rteo",
-          "source": "Crossref",
-          "doi": "10.11144/javeriana.sc31.rteo",
-          "venue": "Universitas Scientiarum"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139500/",
+          "source": "PubMed",
+          "doi": "10.1021/jacs.6c20174",
+          "venue": "Journal of the American Chemical Society"
         },
         {
           "area": "Energia, termodinâmica e sistemas complexos",
-          "title": "Study on Elemental Impurity Test Methods for the Japanese Standards of Quasi-Drug Ingredients I: Microwave Digestion-Inductively Coupled Plasma Mass Spectrometry and Energy-Dispersive X-Ray Fluorescence",
+          "title": "Scanning Electron Microscopy and Energy Dispersive Spectroscopy Reveal Amorphous Calcium Phosphate Cores in Ductal Plugs Bearing Calcium Oxalate Stone Overgrowths",
           "published": "2026-12-05",
           "authors": [
-            "Reiji Kubota",
-            "Yuki Tanaka",
-            "Yoshiko Tousaka",
-            "Nahoko Uchiyama"
+            "Victor Hugo Canela",
+            "Antonia Costa-Bauzá",
+            "Felix Grases",
+            "Sharon B Bledsoe",
+            "James E Lingeman",
+            "James C Williams"
           ],
-          "url": "https://doi.org/10.1248/cpb.c26-00423",
+          "url": "https://doi.org/10.1093/joneph/aajag295",
           "source": "Crossref",
-          "doi": "10.1248/cpb.c26-00423",
-          "venue": "Chemical and Pharmaceutical Bulletin"
+          "doi": "10.1093/joneph/aajag295",
+          "venue": "Journal of Nephrology"
+        },
+        {
+          "area": "Energia, termodinâmica e sistemas complexos",
+          "title": "Remote sensing applications for indirect assessment of earthworm habitats and distribution",
+          "published": "2026-12-05",
+          "authors": [
+            "Nishalika Singh",
+            "Bhumika Sharma",
+            "Cherry Agarwal",
+            "Khushi Singh",
+            "Shefali Gulliya"
+          ],
+          "url": "https://doi.org/10.1007/s10669-026-10173-z",
+          "source": "Crossref",
+          "doi": "10.1007/s10669-026-10173-z",
+          "venue": "Environment Systems and Decisions"
+        },
+        {
+          "area": "Energia, termodinâmica e sistemas complexos",
+          "title": "Comparison of removal torque loss in three-unit titanium-base–supported zirconia fixed dental prostheses with engaging and non-engaging configurations across three implant systems: a laboratory fatigue study",
+          "published": "2026-12-05",
+          "authors": [
+            "Ali Ihsan Cetin",
+            "Ikbal Leblebicioglu Kurtulus",
+            "Ozden Melis Durmaz Yilmaz"
+          ],
+          "url": "https://doi.org/10.1186/s12903-026-10496-y",
+          "source": "Crossref",
+          "doi": "10.1186/s12903-026-10496-y",
+          "venue": "BMC Oral Health"
         }
       ]
     }
