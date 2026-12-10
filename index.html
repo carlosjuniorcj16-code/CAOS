@@ -56,10 +56,36 @@ footer{background:var(--navy);color:#dce2ed;padding:27px 0 34px}.foot{display:fl
 @media(max-width:800px){.tor-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tor-section{padding:18px}}
 @media(max-width:520px){.tor-grid{grid-template-columns:1fr}.tor-head{display:block}}
 
+
+/* Navigation groups and OVERJOY bridge */
+.nav{gap:17px;flex-wrap:wrap}
+.nav-group{position:relative;font-size:12px;color:#e0e5f0}
+.nav-group summary{cursor:pointer;list-style:none;letter-spacing:.03em;padding:8px 0}
+.nav-group summary::-webkit-details-marker{display:none}
+.nav-group summary:after{content:"⌄";margin-left:5px;color:#f0c54b}
+.nav-menu{position:absolute;z-index:30;top:100%;left:-14px;min-width:210px;padding:8px;background:#fffdf8;border:1px solid #d8d4ca;box-shadow:0 12px 28px rgba(0,0,0,.18);display:grid;gap:2px}
+.nav-menu a{display:block;padding:9px 11px;color:#253451!important;font-size:12px!important}
+.nav-menu a:hover{background:#f1ead9;color:#173c70!important}
+.nav-overjoy{display:inline-flex;align-items:center;gap:7px;padding:9px 13px;background:#f5bd16;color:#382400!important;border-radius:3px;font-weight:900!important;letter-spacing:.06em!important;box-shadow:0 4px 12px rgba(245,189,22,.18)}
+.nav-overjoy span{font-size:17px}.nav-overjoy small{font-size:9px;text-transform:uppercase;letter-spacing:.08em}
+.nav-overjoy:hover{background:#ffd34f;color:#382400!important;transform:translateY(-1px)}
+@media(max-width:850px){.nav{justify-content:flex-start}.nav-group{font-size:11px}}
+@media(max-width:600px){.nav{justify-content:flex-start;gap:9px 13px}.nav-menu{left:0}.nav-overjoy{padding:7px 9px}.nav-overjoy small{display:none}}
+
 </style><link rel="stylesheet" href="./assets/caos-refresh.css">
 </head>
 <body>
-<header class="topbar"><div class="wrap topinner"><a class="brand" href="#"><span class="brandmark"><img src="./assets/caos-mark.svg" alt="" width="34" height="34"></span><span><span class="brandname">CAOS</span><span class="brandline" data-i18n="brand">Diretório público do conhecimento</span></span></a><nav class="nav"><a href="#diretorio" data-i18n="navDirectory">Diretório</a><a href="#sobre" data-i18n="navAbout">Sobre</a><a href="./ai-data.html" id="aiNav" data-i18n="navAI">Dados para IA</a><a href="./software.html" data-i18n="navSoftware">Software livre</a><a href="./freeware.html" data-i18n="navFreeware">Recursos gratuitos</a><a href="./quantum.html" data-i18n="navQuantum">Ciência quântica</a><a href="./radar.html" data-i18n="navRadar">Radar</a><a href="#rede-tor" data-i18n="navTOR">Rede TOR</a><a href="./acesso.html" data-i18n="navAccess">Acessar</a><a href="./sponsor.html" data-i18n="navSponsor">Sponsor</a><a href="https://github.com/carlosjuniorcj16-code/CAOS" target="_blank" rel="noopener" data-i18n="navContribute">Contribuir ↗</a><select class="lang" id="language" aria-label="Idioma"><option value="pt">Português</option><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ru">Русский</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ko">한국어</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="tr">Türkçe</option></select></nav></div></header>
+<header class="topbar"><div class="wrap topinner"><a class="brand" href="#"><span class="brandmark"><img src="./assets/caos-mark.svg" alt="" width="34" height="34"></span><span><span class="brandname">CAOS</span><span class="brandline" data-i18n="brand">Diretório público do conhecimento</span></span></a><nav class="nav" aria-label="Main navigation">
+<a href="#diretorio" data-i18n="navDirectory">Diretório</a>
+<details class="nav-group"><summary>Coleções</summary><div class="nav-menu">
+<a href="./ai-data.html" data-i18n="navAI">Dados para IA</a><a href="./software.html" data-i18n="navSoftware">Software livre</a><a href="./freeware.html" data-i18n="navFreeware">Recursos gratuitos</a><a href="./quantum.html" data-i18n="navQuantum">Ciência quântica</a><a href="./radar.html" data-i18n="navRadar">Radar</a><a href="#rede-tor" data-i18n="navTOR">Rede TOR</a>
+</div></details>
+<a href="#sobre" data-i18n="navAbout">Sobre</a>
+<a href="https://github.com/carlosjuniorcj16-code/CAOS" target="_blank" rel="noopener" data-i18n="navContribute">Contribuir ↗</a>
+<a class="nav-overjoy" href="./overjoy.html"><span>✳</span> OVERJOY <small>Movement</small></a>
+<a href="./sponsor.html" data-i18n="navSponsor">Sponsor</a>
+<select class="lang" id="language" aria-label="Idioma"><option value="pt">Português</option><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ru">Русский</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ko">한국어</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="tr">Türkçe</option></select>
+</nav></div></header>
 
 
 <section class="hero"><div class="wrap hero-inner"><div><div class="eyebrow" data-i18n="eyebrow">Um índice aberto de fontes para descobrir o mundo</div><h1 data-i18n="headline">O conhecimento é vasto. <em>Os caminhos também.</em></h1><p class="intro" data-i18n="intro">A CAOS reúne links para bibliotecas, arquivos, instituições de pesquisa, periódicos, bases de dados e outras fontes de informação. Um ponto de partida público para quem deseja pesquisar, aprender, comparar e descobrir.</p></div><aside class="hero-note"><strong data-i18n="noteLabel">Um diretório, muitas portas</strong><span id="heroCount" aria-live="polite">—</span><span id="heroCountLabel" class="hero-count-label">URLs únicas no catálogo</span><span id="heroNoteText">Fontes de instituições, bibliotecas, arquivos e centros de pesquisa de diferentes países e regiões, em vários idiomas. A interface está disponível em 15 idiomas; cada fonte preserva seu idioma original.</span></aside></div></section>
