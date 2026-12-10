@@ -142,7 +142,7 @@ def main():
         "data/sources.json", "data/ai_sources.json", "data/languages.json",
         "data/research-radar.json", "data/reading-recommendations.json",
         "data/open-source-software.json", "data/freeware.json", "data/quantum.json",
-        "data/global-sources.json", "search-index.json", "site-stats.json", "sponsor.html",
+        "data/global-sources.json", "search-index.json", "site-stats.json", "sponsor.html", "overjoy.html",
     ):
         src = ROOT / relative
         if src.exists():
@@ -357,7 +357,7 @@ def main():
     # missing tags, so this step remains safe to rerun on every build.
     standalone_pages = (
         "ai-data.html", "radar.html", "leituras.html",
-        "software.html", "freeware.html", "quantum.html",
+        "software.html", "freeware.html", "quantum.html", "overjoy.html",
     )
     for relative in standalone_pages:
         page_path = OUT / relative
@@ -395,7 +395,7 @@ def main():
             page = page.replace("</head>", "\n" + "\n".join(additions) + "\n</head>", 1)
             page_path.write_text(page, encoding="utf-8")
     add_url("/")
-    for standalone in ("/ai-data.html", "/radar.html", "/leituras.html", "/software.html", "/freeware.html", "/quantum.html", "/sponsor.html"):
+    for standalone in ("/ai-data.html", "/radar.html", "/leituras.html", "/software.html", "/freeware.html", "/quantum.html", "/sponsor.html", "/overjoy.html"):
         add_url(standalone)
 
     # Keep the sitemap index deterministic and free of duplicate locations.

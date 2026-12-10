@@ -52,6 +52,10 @@ jobs:
           test "$(cat dist/google2b327fbc3ae3d9fa.html)" = "google-site-verification: google2b327fbc3ae3d9fa.html"
           test -s dist/acesso.html
           test -s dist/sponsor.html
+          test -s dist/overjoy.html
+          test -s dist/assets/overjoy.css
+          test -s dist/assets/overjoy.js
+          for path in assets/overjoy/verdant-horizon.svg assets/overjoy/garden-cities.svg assets/overjoy/commons-valley.svg assets/overjoy/regenerative-coast.svg; do test -s "dist/$path"; done
           test -s dist/robots.txt
           test -s dist/sitemap.xml
           test -s dist/search-index.json
@@ -83,7 +87,7 @@ jobs:
               locations.extend(node.text for node in shard.findall(".//{*}loc") if node.text)
           if len(locations) != len(set(locations)):
               raise SystemExit("Sitemap contains duplicate URL locations.")
-          standalone_pages = ("ai-data.html", "radar.html", "leituras.html", "software.html", "freeware.html", "quantum.html", "sponsor.html")
+          standalone_pages = ("ai-data.html", "radar.html", "leituras.html", "software.html", "freeware.html", "quantum.html", "sponsor.html", "overjoy.html")
           for page in standalone_pages:
               expected = "https://carlosjuniorcj16-code.github.io/CAOS/" + page
               if expected not in locations:
