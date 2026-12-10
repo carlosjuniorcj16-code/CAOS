@@ -56,15 +56,12 @@ O diretório pode apoiar estudo, ensino, jornalismo, pesquisa, descoberta de dad
 
 ## Patrocínio
 
-O CAOS oferece três opções de patrocínio claramente identificadas:
+O CAOS oferece um único plano opcional:
 
-- **Founding Sponsor — US$ 20, pagamento único:** oferta limitada ao grupo inicial. A identificação de patrocinador permanece publicada durante a vida útil do diretório, sujeita às políticas editoriais, de segurança e de qualidade dos links.
-- **Monthly Sponsor — US$ 20 por mês:** listagem patrocinada ativa durante o período mensal pago.
-- **Annual Sponsor — US$ 200 por ano:** listagem patrocinada ativa durante o período anual pago.
-
-Listagens comuns continuam gratuitas. O patrocínio é opcional e não altera inclusão, relevância, critérios editoriais, ordenação ou classificação nos resultados comuns. Não oferece posição permanente na página inicial, exclusividade de categoria, imunidade a revisões nem garantia de tráfego, cliques, contatos ou vendas.
-
-Todas as candidaturas passam por revisão e aprovação manual. A cobrança e a confirmação do pagamento também são manuais: o site não oferece checkout nem renovação automática. Os planos mensal e anual só permanecem ativos durante o período pago; uma nova vigência depende de novo pagamento. Os termos aplicáveis de cancelamento e reembolso são informados antes do pagamento.
+- **CAOS Lifetime Sponsor — US$ 20, pagamento único:** uma listagem patrocinada claramente identificada em categoria pertinente, mantida durante a vida útil do diretório, sujeita às políticas editoriais, de segurança e de qualidade dos links.
+- **Listagens comuns continuam gratuitas.** O pagamento não é necessário para inclusão no catálogo.
+- O patrocínio não altera inclusão, relevância, critérios editoriais, ordenação ou classificação nos resultados comuns. Não oferece posição permanente na página inicial, exclusividade de categoria, imunidade a revisões nem garantia de tráfego, cliques, contatos ou vendas.
+- Todas as candidaturas passam por revisão e aprovação manual. A cobrança e a confirmação do pagamento também são manuais; o site não oferece checkout nem renovação automática.
 
 ## Estrutura
 
