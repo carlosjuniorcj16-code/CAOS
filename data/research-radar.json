@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-05T16:24:50+00:00",
+  "updated_at": "2026-12-12T00:33:02+00:00",
   "window_days": 45,
   "sources": [
     "arXiv",
@@ -11,83 +11,69 @@
   "items": [
     {
       "area": "Inteligência artificial",
-      "title": "Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analyser for the Leukocyte Module.",
-      "published": "2026-12-05",
+      "title": "Performance Evaluation of Procedural Content Generation for Dynamic Object Placement in a Processing-Based 2D Game",
+      "published": "2026-12-12",
       "authors": [
-        "Luo G",
-        "Wang G",
-        "Zheng L",
-        "Zhang Q",
-        "Cheng R",
-        "Kang L"
+        "Yoseph Satria Praka",
+        "Sinantya Feranti Anindya"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140331/",
-      "source": "PubMed",
-      "doi": "10.1111/ijlh.70298",
-      "venue": "International journal of laboratory hematology"
+      "url": "https://doi.org/10.47776/nuai.v2i2.2212",
+      "source": "Crossref",
+      "doi": "10.47776/nuai.v2i2.2212",
+      "venue": "Nusantara Journal of Artificial Intelligence and Information Systems"
     },
     {
       "area": "Linguagem e comunicação",
-      "title": "Mechanistic and translational insights into exosomal microRNAs in autoimmune disease modulation.",
-      "published": "2026-12-05",
+      "title": "Examining psychological well-being among Iranian EFL teachers: Career stage and employment sector differences",
+      "published": "2026-12-12",
       "authors": [
-        "Sahu A",
-        "Dwivedi SD",
-        "Yadav S",
-        "Singh MR",
-        "Singh D"
+        "Vajihe Ebrahimi",
+        "Abbas Ali Zarei",
+        "Rajab Esfandiari"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140029/",
-      "source": "PubMed",
-      "doi": "10.1007/s12026-026-09893-w",
-      "venue": "Immunologic research"
+      "url": "https://doi.org/10.29140/ajal.2026.102911",
+      "source": "Crossref",
+      "doi": "10.29140/ajal.2026.102911",
+      "venue": "Australian Journal of Applied Linguistics"
     },
     {
       "area": "Robótica e sistemas autônomos",
-      "title": "Remote sensing applications for indirect assessment of earthworm habitats and distribution",
-      "published": "2026-12-05",
+      "title": "Human Centered AI Ethics, Algorithmic Bias, and Data Synthesis in Social Work and Military Settings",
+      "published": "2026-12-12",
       "authors": [
-        "Nishalika Singh",
-        "Bhumika Sharma",
-        "Cherry Agarwal",
-        "Khushi Singh",
-        "Shefali Gulliya"
+        "Adams Adah Otakwu"
       ],
-      "url": "https://doi.org/10.1007/s10669-026-10173-z",
+      "url": "https://doi.org/10.52909/lsjg.v1i4.436",
       "source": "Crossref",
-      "doi": "10.1007/s10669-026-10173-z",
-      "venue": "Environment Systems and Decisions"
-    },
-    {
-      "area": "Biociências e saúde",
-      "title": "High-Sensitivity Sensor Identifies Anticancer Drugs as Off-Target Activators of Serotonin Receptor 1A.",
-      "published": "2026-12-05",
-      "authors": [
-        "Marquez-Gomez PL",
-        "Patel A",
-        "Damiano SR",
-        "Zheng C",
-        "Peralta-Yahya P"
-      ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140243/",
-      "source": "PubMed",
-      "doi": "10.1021/acssynbio.6c00660",
-      "venue": "ACS synthetic biology"
+      "doi": "10.52909/lsjg.v1i4.436",
+      "venue": "Legal Systems, Justice, and Governance in Contemporary Society"
     },
     {
       "area": "Terra, clima e espaço",
-      "title": "Measuring Climate Change Perception in Rural Communities of the Eastern Amazon.",
-      "published": "2026-12-05",
+      "title": "Aerodynamic Effects of Taper Ratio Variation on UAV Wing Performance",
+      "published": "2026-12-12",
       "authors": [
-        "Hamid SS",
-        "Matlaba VJ",
-        "Dos Santos JF",
-        "Moia GCM"
+        "Veysel Erol",
+        "Tolunay Dağ",
+        "Sezer Çoban",
+        "Tuğrul Oktay"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139916/",
-      "source": "PubMed",
-      "doi": "10.1007/s00267-026-02646-3",
-      "venue": "Environmental management"
+      "url": "https://doi.org/10.23890/ijast.vm07is02.0201",
+      "source": "Crossref",
+      "doi": "10.23890/ijast.vm07is02.0201",
+      "venue": "International Journal of Aviation Science and Technology"
+    },
+    {
+      "area": "Data centers e infraestrutura computacional",
+      "title": "Human Centered AI Ethics, Algorithmic Bias, and Data Synthesis in Social Work and Military Settings",
+      "published": "2026-12-12",
+      "authors": [
+        "Adams Adah Otakwu"
+      ],
+      "url": "https://doi.org/10.52909/lsjg.v1i4.436",
+      "source": "Crossref",
+      "doi": "10.52909/lsjg.v1i4.436",
+      "venue": "Legal Systems, Justice, and Governance in Contemporary Society"
     }
   ],
   "source_health": {
