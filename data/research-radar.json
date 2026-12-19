@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-05T16:24:50+00:00",
+  "updated_at": "2026-12-19T13:16:59+00:00",
   "window_days": 45,
   "sources": [
     "arXiv",
@@ -11,83 +11,78 @@
   "items": [
     {
       "area": "Inteligência artificial",
-      "title": "Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analyser for the Leukocyte Module.",
-      "published": "2026-12-05",
+      "title": "3D Finite Element Modelling for Thrust Force Prediction in Al7075-T6 Drilling: A Comparative Analysis of Machine Learning Approaches",
+      "published": "2026-12-19",
       "authors": [
-        "Luo G",
-        "Wang G",
-        "Zheng L",
-        "Zhang Q",
-        "Cheng R",
-        "Kang L"
+        "Chinnasami Sivaji"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140331/",
-      "source": "PubMed",
-      "doi": "10.1111/ijlh.70298",
-      "venue": "International journal of laboratory hematology"
+      "url": "https://doi.org/10.46632/jame/5/4/3",
+      "source": "Crossref",
+      "doi": "10.46632/jame/5/4/3",
+      "venue": "REST Journal on Advances in Mechanical Engineering"
     },
     {
       "area": "Linguagem e comunicação",
-      "title": "Mechanistic and translational insights into exosomal microRNAs in autoimmune disease modulation.",
-      "published": "2026-12-05",
+      "title": "Gasdermin signaling beyond pyroptosis in MASH-Associated hepatocellular carcinoma: stellate-myeloid crosstalk and immunotherapy resistance.",
+      "published": "2026-12-19",
       "authors": [
-        "Sahu A",
-        "Dwivedi SD",
-        "Yadav S",
-        "Singh MR",
-        "Singh D"
+        "Al Khatib AO",
+        "Kholmurodov I",
+        "Tursunov O",
+        "Jbar RM",
+        "Jamuna KV",
+        "Maharana L"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140029/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213231/",
       "source": "PubMed",
-      "doi": "10.1007/s12026-026-09893-w",
-      "venue": "Immunologic research"
+      "doi": "10.1080/1750743x.2026.2776900",
+      "venue": "Immunotherapy"
     },
     {
       "area": "Robótica e sistemas autônomos",
-      "title": "Remote sensing applications for indirect assessment of earthworm habitats and distribution",
-      "published": "2026-12-05",
+      "title": "Closing the gap between human expertise and machine precision: human-robot collaboration in surgical robotics.",
+      "published": "2026-12-19",
       "authors": [
-        "Nishalika Singh",
-        "Bhumika Sharma",
-        "Cherry Agarwal",
-        "Khushi Singh",
-        "Shefali Gulliya"
+        "Kok Wah JN"
       ],
-      "url": "https://doi.org/10.1007/s10669-026-10173-z",
-      "source": "Crossref",
-      "doi": "10.1007/s10669-026-10173-z",
-      "venue": "Environment Systems and Decisions"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212338/",
+      "source": "PubMed",
+      "doi": "10.1007/s11701-026-04367-5",
+      "venue": "Journal of robotic surgery"
     },
     {
       "area": "Biociências e saúde",
-      "title": "High-Sensitivity Sensor Identifies Anticancer Drugs as Off-Target Activators of Serotonin Receptor 1A.",
-      "published": "2026-12-05",
+      "title": "Site-Specific Introduction of Noncanonical Amino Acids Into Natural and Engineered Non-Ribosomal Peptides.",
+      "published": "2026-12-19",
       "authors": [
-        "Marquez-Gomez PL",
-        "Patel A",
-        "Damiano SR",
-        "Zheng C",
-        "Peralta-Yahya P"
+        "Schreiber M",
+        "Dehghan M",
+        "Kibet S",
+        "Tvilum M",
+        "Kegler C",
+        "Hoffmann K"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140243/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213237/",
       "source": "PubMed",
-      "doi": "10.1021/acssynbio.6c00660",
-      "venue": "ACS synthetic biology"
+      "doi": "10.1002/anie.8217962",
+      "venue": "Angewandte Chemie (International ed. in English)"
     },
     {
       "area": "Terra, clima e espaço",
-      "title": "Measuring Climate Change Perception in Rural Communities of the Eastern Amazon.",
-      "published": "2026-12-05",
+      "title": "Lecture timetables and academic performance in young university students enrolled in Science &amp; Technology degrees",
+      "published": "2026-12-19",
       "authors": [
-        "Hamid SS",
-        "Matlaba VJ",
-        "Dos Santos JF",
-        "Moia GCM"
+        "Gianluca Giusti",
+        "Chiara Mangini",
+        "Lisa Zarantonello",
+        "Davide Erminelli",
+        "Paolo Ferrari",
+        "Anna C. Frigo"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139916/",
-      "source": "PubMed",
-      "doi": "10.1007/s00267-026-02646-3",
-      "venue": "Environmental management"
+      "url": "https://doi.org/10.1080/07420528.2026.2777787",
+      "source": "Crossref",
+      "doi": "10.1080/07420528.2026.2777787",
+      "venue": "Chronobiology International"
     }
   ],
   "source_health": {
