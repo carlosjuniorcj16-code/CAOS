@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-05T16:24:50+00:00",
+  "updated_at": "2026-12-25T23:28:04+00:00",
   "window_days": 45,
   "sources": [
     "arXiv",
@@ -11,83 +11,81 @@
   "items": [
     {
       "area": "Inteligência artificial",
-      "title": "Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analyser for the Leukocyte Module.",
-      "published": "2026-12-05",
+      "title": "Estimating Aspect Ratio Distributions of Cellulose Nanofibers from Sedimentation Profiles Using a Machine-Learning Guided Approach.",
+      "published": "2026-12-25",
       "authors": [
-        "Luo G",
-        "Wang G",
-        "Zheng L",
-        "Zhang Q",
-        "Cheng R",
-        "Kang L"
+        "Nakayama K",
+        "Sakakibara K"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140331/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241628/",
       "source": "PubMed",
-      "doi": "10.1111/ijlh.70298",
-      "venue": "International journal of laboratory hematology"
+      "doi": "10.1021/acs.biomac.6c01807",
+      "venue": "Biomacromolecules"
     },
     {
       "area": "Linguagem e comunicação",
-      "title": "Mechanistic and translational insights into exosomal microRNAs in autoimmune disease modulation.",
-      "published": "2026-12-05",
+      "title": "Unveiling a Century of Fischer-Tropsch Synthesis through Large-Language-Model-Assisted Literature Triage and Data Extraction.",
+      "published": "2026-12-25",
       "authors": [
-        "Sahu A",
-        "Dwivedi SD",
-        "Yadav S",
-        "Singh MR",
-        "Singh D"
+        "Li Y",
+        "Yang H",
+        "Sun W",
+        "Zhao JW",
+        "Cai Y",
+        "Diao T"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140029/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241609/",
       "source": "PubMed",
-      "doi": "10.1007/s12026-026-09893-w",
-      "venue": "Immunologic research"
+      "doi": "10.1021/jacs.6c17593",
+      "venue": "Journal of the American Chemical Society"
     },
     {
       "area": "Robótica e sistemas autônomos",
-      "title": "Remote sensing applications for indirect assessment of earthworm habitats and distribution",
-      "published": "2026-12-05",
+      "title": "&lt;b&gt;ҚАЗАҚСТАННЫҢ ОҢТҮСТІК АЙМАҒЫ ЖАҒДАЙЫНДА ЦЕНТРЛІК-БҰРЫЛМАЛЫ МАШИНАМЕН ҮЗІК-ҮЗІК ЖАҢБЫРЛАТУ КЕЗІНДЕГІ БУЛАНУ ШЫҒЫНДАРЫН БАҒАЛАУДЫ НЕГІЗДЕУ&lt;/b&gt;",
+      "published": "2026-12-25",
       "authors": [
-        "Nishalika Singh",
-        "Bhumika Sharma",
-        "Cherry Agarwal",
-        "Khushi Singh",
-        "Shefali Gulliya"
+        "М. Есембай",
+        "А. Камшыбаев",
+        "Б. Култасов",
+        "А. Дуанбекова",
+        "А. Мейрбекова"
       ],
-      "url": "https://doi.org/10.1007/s10669-026-10173-z",
+      "url": "https://doi.org/10.52578/3134-8556-2026-4-443-455",
       "source": "Crossref",
-      "doi": "10.1007/s10669-026-10173-z",
-      "venue": "Environment Systems and Decisions"
+      "doi": "10.52578/3134-8556-2026-4-443-455",
+      "venue": "Agricultural Systems and Natural Resources"
     },
     {
       "area": "Biociências e saúde",
-      "title": "High-Sensitivity Sensor Identifies Anticancer Drugs as Off-Target Activators of Serotonin Receptor 1A.",
-      "published": "2026-12-05",
+      "title": "SPIN1 in cancer: molecular functions, regulatory mechanisms and therapeutic perspectives.",
+      "published": "2026-12-25",
       "authors": [
-        "Marquez-Gomez PL",
-        "Patel A",
-        "Damiano SR",
-        "Zheng C",
-        "Peralta-Yahya P"
+        "Pandey SC",
+        "Aiman U",
+        "Shahid SMA",
+        "Akhtar S",
+        "Khan MKA"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140243/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241488/",
       "source": "PubMed",
-      "doi": "10.1021/acssynbio.6c00660",
-      "venue": "ACS synthetic biology"
+      "doi": "10.1080/17501911.2026.2783088",
+      "venue": "Epigenomics"
     },
     {
       "area": "Terra, clima e espaço",
-      "title": "Measuring Climate Change Perception in Rural Communities of the Eastern Amazon.",
-      "published": "2026-12-05",
+      "title": "<b>Theoretical Foundations of Student Tracking into Vocational Pathways after Lower Secondary Education: International Perspectives and Policy Recommendations for Vietnam</b>",
+      "published": "2026-12-25",
       "authors": [
-        "Hamid SS",
-        "Matlaba VJ",
-        "Dos Santos JF",
-        "Moia GCM"
+        "Van Dat Tran",
+        "Phuong Tam Pham",
+        "Tran Son Ngoc Thien Chuong Lam",
+        "Xuan Lam Tran",
+        "Minh Tuan Lam Le"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139916/",
-      "source": "PubMed",
-      "doi": "10.1007/s00267-026-02646-3",
-      "venue": "Environmental management"
+      "url": "https://doi.org/10.52714/dthu.ajes.38.2056",
+      "source": "Crossref",
+      "doi": "10.52714/dthu.ajes.38.2056",
+      "venue": "Dong Thap University Journal of Science"
     }
   ],
   "source_health": {
