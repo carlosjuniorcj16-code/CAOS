@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-05T16:24:50+00:00",
+  "updated_at": "2027-01-02T00:44:39+00:00",
   "window_days": 45,
   "sources": [
     "arXiv",
@@ -11,83 +11,75 @@
   "items": [
     {
       "area": "Inteligência artificial",
-      "title": "Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analyser for the Leukocyte Module.",
-      "published": "2026-12-05",
+      "title": "Design and Performance Evaluation of a Semi-Automatic Milk Pie Dough Forming Machine for Small-Scale Food Production",
+      "published": "2027-01-02",
       "authors": [
-        "Luo G",
-        "Wang G",
-        "Zheng L",
-        "Zhang Q",
-        "Cheng R",
-        "Kang L"
+        "Sugiyanto",
+        "Erni Widiastuti",
+        "Yitno Puguh Martomo",
+        "Reva Andriyanto"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140331/",
-      "source": "PubMed",
-      "doi": "10.1111/ijlh.70298",
-      "venue": "International journal of laboratory hematology"
+      "url": "https://doi.org/10.68252/seat.11",
+      "source": "Crossref",
+      "doi": "10.68252/seat.11",
+      "venue": "Scientific Experiences in Applied Technology"
     },
     {
       "area": "Linguagem e comunicação",
-      "title": "Mechanistic and translational insights into exosomal microRNAs in autoimmune disease modulation.",
-      "published": "2026-12-05",
+      "title": "Fermeture percutanée simultanée d’une communication interauriculaire et d’une persistance du canal artériel par voie jugulaire interne chez un enfant présentant une interruption de la veine cave inférieure : à propos d’un cas",
+      "published": "2027-01-02",
       "authors": [
-        "Sahu A",
-        "Dwivedi SD",
-        "Yadav S",
-        "Singh MR",
-        "Singh D"
+        "Yves N’da Kouakou N’Goran",
+        "Micesse Tano-Akoto",
+        "Ami Echua Manzan Avoh",
+        "Zenabou Camara",
+        "Joaquim Miró",
+        "Kouadio Euloge Kramoh"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140029/",
-      "source": "PubMed",
-      "doi": "10.1007/s12026-026-09893-w",
-      "venue": "Immunologic research"
+      "url": "https://doi.org/10.68886/ct.185.8",
+      "source": "Crossref",
+      "doi": "10.68886/ct.185.8",
+      "venue": "Cardiologie Tropicale"
     },
     {
       "area": "Robótica e sistemas autônomos",
-      "title": "Remote sensing applications for indirect assessment of earthworm habitats and distribution",
-      "published": "2026-12-05",
+      "title": "Leaveism in community nursing: a systems thinking discussion",
+      "published": "2027-01-02",
       "authors": [
-        "Nishalika Singh",
-        "Bhumika Sharma",
-        "Cherry Agarwal",
-        "Khushi Singh",
-        "Shefali Gulliya"
+        "Edwin Tapiwa Chamanga",
+        "Cate Wood"
       ],
-      "url": "https://doi.org/10.1007/s10669-026-10173-z",
+      "url": "https://doi.org/10.12968/bjcn.2026.0122",
       "source": "Crossref",
-      "doi": "10.1007/s10669-026-10173-z",
-      "venue": "Environment Systems and Decisions"
-    },
-    {
-      "area": "Biociências e saúde",
-      "title": "High-Sensitivity Sensor Identifies Anticancer Drugs as Off-Target Activators of Serotonin Receptor 1A.",
-      "published": "2026-12-05",
-      "authors": [
-        "Marquez-Gomez PL",
-        "Patel A",
-        "Damiano SR",
-        "Zheng C",
-        "Peralta-Yahya P"
-      ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140243/",
-      "source": "PubMed",
-      "doi": "10.1021/acssynbio.6c00660",
-      "venue": "ACS synthetic biology"
+      "doi": "10.12968/bjcn.2026.0122",
+      "venue": "British Journal of Community Nursing"
     },
     {
       "area": "Terra, clima e espaço",
-      "title": "Measuring Climate Change Perception in Rural Communities of the Eastern Amazon.",
-      "published": "2026-12-05",
+      "title": "The relationship of transformational leadership, lecturer’s commitment, and students’ burnout among university students in Yinchuan City, China",
+      "published": "2027-01-02",
       "authors": [
-        "Hamid SS",
-        "Matlaba VJ",
-        "Dos Santos JF",
-        "Moia GCM"
+        "Xiaoyu Li",
+        "Bity Salwana Alias"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139916/",
-      "source": "PubMed",
-      "doi": "10.1007/s00267-026-02646-3",
-      "venue": "Environmental management"
+      "url": "https://doi.org/10.33306/mjssh/474",
+      "source": "Crossref",
+      "doi": "10.33306/mjssh/474",
+      "venue": "Muallim Journal of Social Science and Humanities"
+    },
+    {
+      "area": "Data centers e infraestrutura computacional",
+      "title": "Acoustic Data Classification via Listen, Think, Understand Model in Ocean Noisy Environments",
+      "published": "2027-01-02",
+      "authors": [
+        "Amith Ramaswamy",
+        "Ashokkumar Patel",
+        "Yuchou Chang"
+      ],
+      "url": "https://doi.org/10.55708/js0601002",
+      "source": "Crossref",
+      "doi": "10.55708/js0601002",
+      "venue": "Journal of Engineering Research and Sciences"
     }
   ],
   "source_health": {
